@@ -1,0 +1,30 @@
+---
+search: false
+---
+
+@charset "utf-8";
+
+// Logo colors
+$guild-green: #4e9743;
+$guild-blue: #518ac8;
+$guild-orange: #f36e2a;
+$guild-yellow: #ffca0d;
+// Darker shades, for text and for backgrounds behind white text
+$guild-green-dark: #39752f;
+$guild-blue-dark: #2c639c;
+$guild-ink: #263036;
+
+$text-color: $guild-ink;
+$primary-color: $guild-green-dark;
+$info-color: $guild-blue;
+$success-color: $guild-green;
+$warning-color: $guild-yellow;
+$danger-color: $guild-orange;
+$link-color: $guild-blue-dark;
+$link-color-visited: $guild-blue-dark;
+$masthead-link-color: $guild-ink;
+$masthead-link-color-hover: $guild-green-dark;
+
+@import "minimal-mistakes/skins/default";
+@import "minimal-mistakes";
+@import "guild";

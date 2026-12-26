@@ -1,0 +1,11 @@
+---
+layout: single
+---
+{% if page.meeting %}
+<dl class="meeting-facts">
+  <div><dt>Meeting</dt><dd>{{ page.meeting.date | date: "%B %-d, %Y" }}</dd></div>
+  {% if page.meeting.speakers %}<div><dt>{% if page.meeting.speakers.size > 1 %}Speakers{% else %}Speaker{% endif %}</dt><dd>{{ page.meeting.speakers | join: ", " | escape }}</dd></div>{% endif %}
+  {% if page.meeting.sponsor %}<div><dt>Sponsor</dt><dd>{{ page.meeting.sponsor | escape }}</dd></div>{% endif %}
+</dl>
+{% endif %}
+{{ content }}

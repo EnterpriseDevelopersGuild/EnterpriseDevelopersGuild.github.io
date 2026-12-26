@@ -1,0 +1,104 @@
+---
+layout: landing
+title: "Enterprise Developers Guild"
+permalink: /
+search: false
+redirect_from:
+  - /about/
+  - /contact/
+---
+{%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" | sort: "name" -%}
+<section class="band band--hero">
+  <div class="band__inner">
+    <p class="hero__eyebrow">1998 – 2020</p>
+    <h1 class="hero__logo"><img src="{{ '/assets/images/logo.png' | relative_url }}" width="413" height="100" alt="Enterprise Developers Guild"></h1>
+    <p class="hero__place">in Charlotte, NC</p>
+    <p class="hero__intro">The Enterprise Developers Guild was an independently run, volunteer user group that met monthly to share what its members knew about Microsoft-centric technology. The first meeting was on August 11, 1998, and the last was on November 24, 2020. For posterity, here is what we posted along the way.</p>
+    <nav class="years" aria-label="Posts by year">
+      {%- for year in years %}
+      <a href="{{ '/archive/' | relative_url }}#{{ year.name }}">{{ year.name }}</a>
+      {%- endfor %}
+    </nav>
+  </div>
+</section>
+
+<section class="band band--green">
+  <div class="band__inner">
+    <h2>How It Worked</h2>
+    <div class="columns">
+      <div>
+        <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+        <h3>Fourth Tuesdays</h3>
+        <p>We met from 6:00 to 8:00 PM on the fourth Tuesday of every month except December, usually at the Microsoft office in Charlotte. In 2020 we moved online.</p>
+      </div>
+      <div>
+        <i class="fas fa-pizza-slice" aria-hidden="true"></i>
+        <h3>Free, With Food</h3>
+        <p>Meetings cost nothing to attend, and the host covered food and drinks. Most of our presenters were local developers with something they were excited to share.</p>
+      </div>
+      <div>
+        <i class="fas fa-laptop-code" aria-hidden="true"></i>
+        <h3>Code Camps</h3>
+        <p>On April 30, 2005, we held the first Charlotte Code Camp. User groups from around the region joined in, and it became the <a href="{{ '/2013/04/26/enterprise-developers-guild-enriching-the-it-talent-in-the-carolinas/' | relative_url }}">Carolina Code Camp</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--orange">
+  <div class="band__inner">
+    <h2>Through the Years</h2>
+    <ol class="timeline">
+      <li>
+        <span class="timeline__icon"><i class="fas fa-flag" aria-hidden="true"></i></span>
+        <div><time datetime="1998-08-11">August 1998</time><p>The Guild holds its first meeting.</p></div>
+      </li>
+      <li>
+        <span class="timeline__icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></span>
+        <div><time datetime="2005-04-30">April 2005</time><p>The first Charlotte Code Camp takes place. It later becomes the <a href="{{ '/2013/04/26/enterprise-developers-guild-enriching-the-it-talent-in-the-carolinas/' | relative_url }}">Carolina Code Camp</a>.</p></div>
+      </li>
+      <li>
+        <span class="timeline__icon"><i class="fas fa-birthday-cake" aria-hidden="true"></i></span>
+        <div><time datetime="2017-01-24">January 2017</time><p>We celebrate our <a href="{{ '/2017/01/30/the-developers-guild-hosts-200th-meeting/' | relative_url }}">200th meeting</a>.</p></div>
+      </li>
+      <li>
+        <span class="timeline__icon"><i class="fas fa-video" aria-hidden="true"></i></span>
+        <div><time datetime="2020-03-31">March 2020</time><p>Meetings move online.</p></div>
+      </li>
+      <li>
+        <span class="timeline__icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></span>
+        <div><time datetime="2020-11-24">November 2020</time><p>We hold our last meeting.</p></div>
+      </li>
+      <li>
+        <span class="timeline__icon"><i class="fas fa-envelope-open-text" aria-hidden="true"></i></span>
+        <div><time datetime="2023-05-28">May 2023</time><p>The Guild officially closes with a <a href="{{ '/2023/05/28/a-note-of-appreciation-and-gratitude-to-our-valued-members-and-sponsors/' | relative_url }}">farewell letter</a>.</p></div>
+      </li>
+    </ol>
+    <a class="band__button" href="{{ '/archive/' | relative_url }}">See every post</a>
+  </div>
+</section>
+
+<section class="band band--yellow">
+  <div class="band__inner">
+    <h2>Meeting Number 200</h2>
+    <div class="feature">
+      <img src="{{ '/assets/images/guild-200th-meeting.jpg' | relative_url }}" width="1200" height="764" loading="lazy" alt="Six people laughing as they cut a polka-dot cake topped with a gold 200">
+      <div>
+        <p>On January 24, 2017, we celebrated our 200th meeting with a full house and a cake.</p>
+        <blockquote>
+          <p>“A year of school is 180 days, and I feel like we all got way more than a year of education with our monthly meetings.”</p>
+          <footer>Dan Thyer, Logical Advantage</footer>
+        </blockquote>
+        <a class="band__button" href="{{ '/2017/01/30/the-developers-guild-hosts-200th-meeting/' | relative_url }}">Read about the 200th meeting</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--blue">
+  <div class="band__inner">
+    <h2>Thank You</h2>
+    <p class="band__lead">To every speaker, sponsor, volunteer, and member: there were too many of you over the years to list, and the Guild would not have existed without you.</p>
+    <a class="band__button" href="{{ '/2023/05/28/a-note-of-appreciation-and-gratitude-to-our-valued-members-and-sponsors/' | relative_url }}">Read our farewell letter</a>
+  </div>
+</section>
