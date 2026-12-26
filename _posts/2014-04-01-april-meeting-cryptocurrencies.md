@@ -26,7 +26,7 @@ Maybe you’ve heard of BitCoin, but what about LiteCoin, DogeCoin, AmericanCoin
 
 The meeting presenter is **Chris Williams**.
 
-Chris Williams is a Senior Developer for Level One. He is the author of Professional Windows Phone Game Development (WROX) and numerous articles in CODE Magazine. He’s also a Windows Phone MVP, MCT, MCSD (.NET) Early Adopter, blogger, cryptocoin enthusiast, freelance game developer, conference speaker, INETA Community Champion and 4 year Board of Directors member, and occasionally plays a pretty mean guitar in Rock Band. You can follow him on Twitter at [@chrisgwilliams](http://twitter.com/chrisgwilliams).
+Chris Williams is a Senior Developer for Level One. He is the author of Professional Windows Phone Game Development (WROX) and numerous articles in CODE Magazine. He’s also a Windows Phone MVP, MCT, MCSD (.NET) Early Adopter, blogger, cryptocoin enthusiast, freelance game developer, conference speaker, INETA Community Champion and 4 year Board of Directors member, and occasionally plays a pretty mean guitar in Rock Band. You can follow him on Twitter at [@chrisgwilliams](https://twitter.com/chrisgwilliams).
 
 The meeting is sponsored by **SQL Sentry**.
 

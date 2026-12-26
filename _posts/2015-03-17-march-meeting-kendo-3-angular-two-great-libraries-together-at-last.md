@@ -32,4 +32,4 @@ Signature Consultants was established in 1997 with a singular focus: Provide our
 
 Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/219602901/) so we know how much food to order.
 
-**Downloads:** [Slides and Code](http://jtwr.io/1y2CYr5)
+**Downloads:** Slides and Code (no longer available)

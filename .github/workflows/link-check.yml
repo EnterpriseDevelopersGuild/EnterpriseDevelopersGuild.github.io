@@ -1,0 +1,59 @@
+name: Check links
+
+on:
+  schedule:
+    - cron: "17 13 1 * *" # the 1st of each month
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/link-check.yml
+      - scripts/**
+
+permissions:
+  contents: read
+  issues: write
+  actions: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check links
+        id: links
+        run: |
+          set +e
+          python3 scripts/check_links.py report.md
+          code=$?
+          [ -f report.md ] || exit 1 # the checker itself failed
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          echo "broken=$code" >> "$GITHUB_OUTPUT"
+
+      # One issue at a time: opened when links break, updated monthly, closed when all is well.
+      - name: Update the issue
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BROKEN: ${{ steps.links.outputs.broken }}
+        run: |
+          title="Broken links found"
+          number=$(gh issue list --state open --author "app/github-actions" --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ "$BROKEN" != 0 ] && [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+            gh issue comment "$number" --body "Checked again. The list above is up to date."
+          elif [ "$BROKEN" != 0 ]; then
+            gh issue create --title "$title" --body-file report.md
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "All links that could be checked are working."
+          fi
+
+      # GitHub turns off scheduled workflows in public repos after 60 quiet days.
+      - name: Keep the schedule on
+        if: always() && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow enable link-check.yml

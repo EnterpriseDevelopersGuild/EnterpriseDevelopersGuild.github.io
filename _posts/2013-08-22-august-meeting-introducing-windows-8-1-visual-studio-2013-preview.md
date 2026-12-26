@@ -24,6 +24,6 @@ Matt Duffield has over 15 years working in IT. He enjoys building rich user cent
 
 The meeting is sponsored by **Logical Advantage**.
 
-Founded in 2003, Logical Advantage provides IT consulting services because we believe you should do only one thing – and do it better than anyone else. No matter your challenges, we can design, build and deploy custom-built solutions that can drive your business. We specialize in mastering the most complex business hurdles, and in developing enterprise-class solutions backed by custom software and data integration. We deliver solutions that deliver results. Learn more at [www.logicaladvantage.com](http://www.logicaladvantage.com).
+Founded in 2003, Logical Advantage provides IT consulting services because we believe you should do only one thing – and do it better than anyone else. No matter your challenges, we can design, build and deploy custom-built solutions that can drive your business. We specialize in mastering the most complex business hurdles, and in developing enterprise-class solutions backed by custom software and data integration. We deliver solutions that deliver results. Learn more at www.logicaladvantage.com.
 
 **Downloads:** [Slides](https://app.box.com/s/vn2c5vr9upj354xv4ey2) and [Windows 8.1 SDK samples](https://app.box.com/s/clcev3dnxynkcza3u1ta)

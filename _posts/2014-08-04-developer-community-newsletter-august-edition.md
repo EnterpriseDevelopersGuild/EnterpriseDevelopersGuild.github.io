@@ -12,4 +12,4 @@ tags:
   - "Developer Community Newsletter"
 ---
 
-Read the latest Guild news, events, and developer community announcements for August 2014: Business Apps using AngularJS, Azure Partner Boot Camp, & Blue Diamond Awards: [Developer Community Newsletter: August Edition](http://eepurl.com/0gYO5)
+Read the latest Guild news, events, and developer community announcements for August 2014: Business Apps using AngularJS, Azure Partner Boot Camp, & Blue Diamond Awards: Developer Community Newsletter: August Edition

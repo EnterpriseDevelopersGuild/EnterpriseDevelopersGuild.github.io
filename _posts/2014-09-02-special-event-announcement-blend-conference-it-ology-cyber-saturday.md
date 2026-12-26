@@ -60,7 +60,7 @@ Calling all Middle and High School students to attend Cyber Saturday on Septembe
 - **Speaker:** Scott Hanselman, Community Architect – Web Platform and Tools at Microsoft. “I’m a teacher. I speak all over to whoever will listen. I’ve written code that you’ve used. I code, write, speak, empower, promote, braid, learn & listen”
 - **Session A:** Persistence of Vision (PoV) Rocket Badge! Build a PoV display in the shape of a rocket. You will earn how to solder electrical components to a circuit board. After the session, go to a website to customize the displayed message.
 - **Session B:** Code for America (Charlotte Team) Learn how you can become a part of the solution. The Code for America team in the City of Charlotte is working to increase citizen engagement with access to relevant and accurate information.
-- **To Register:** [mscharlotteseptcybersaturday2014.eventbrite.com](https://mscharlotteseptcybersaturday2014.eventbrite.com/)
+- **To Register:** mscharlotteseptcybersaturday2014.eventbrite.com
 
 ### High School
 
@@ -68,7 +68,7 @@ Calling all Middle and High School students to attend Cyber Saturday on Septembe
 - **College Panel:** Hear from college students in the field of technology. What’s cool? Why did they choose it? What do they plan on doing after school? Do you have to have a college degree? Plus your questions answered!
 - **Session A:** Persistence of Vision (PoV) Rocket Badge! Build a PoV display in the shape of a rocket. You will earn how to solder electrical components to a circuit board. After the session, go to a website to customize the displayed message.
 - **Session B:** Code for America (Charlotte Team) Learn how you can become a part of the solution. The Code for America team in the City of Charlotte is working to increase citizen engagement with access to relevant and accurate information.
-- **To Register:** [hscharlotteseptcybersaturday2014.eventbrite.com](https://hscharlotteseptcybersaturday2014.eventbrite.com/)
+- **To Register:** hscharlotteseptcybersaturday2014.eventbrite.com
 
 Cyber Saturday is a free monthly program run by IT-oLogy partners where students can learn more about IT. These creative sessions cover a variety of IT topics including hands-on activities as well as presentations from IT professionals. The content covered on a particular Cyber Saturday rotates each month. The goal of this program is to give students the opportunity to explore and experience technology in new ways, learn about careers in technology, and inspire students to continue to learn through critical thinking so that they increase their skills in STEM.
 

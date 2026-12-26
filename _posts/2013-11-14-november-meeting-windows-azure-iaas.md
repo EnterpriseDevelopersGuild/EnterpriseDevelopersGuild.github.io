@@ -24,6 +24,6 @@ William is a Principal Escalation Engineer responsible for supporting Windows Az
 
 The meeting is sponsored by **Vircon**.
 
-Vircon has earned a reputation for consistently providing the highest quality services always with an emphasis on integrity, and has thus built strong, trust-based relationships with both our clients and our consultants. If you’re interested in joining a dynamic organization which fosters the opportunity for professional development and career advancement, you’re ready for Vircon. With clients all over the country and projects in a variety of technical and business domains, we offer stability, growth and continuous opportunities for expanding your professional experience. Learn more at[www.vircon.com](http://www.vircon.com/).
+Vircon has earned a reputation for consistently providing the highest quality services always with an emphasis on integrity, and has thus built strong, trust-based relationships with both our clients and our consultants. If you’re interested in joining a dynamic organization which fosters the opportunity for professional development and career advancement, you’re ready for Vircon. With clients all over the country and projects in a variety of technical and business domains, we offer stability, growth and continuous opportunities for expanding your professional experience. Learn more atwww.vircon.com.
 
 **Downloads:** [Slides]({{ "/wp-content/uploads/2013/11/iaas-azure-vs-ec2.pdf" | relative_url }})

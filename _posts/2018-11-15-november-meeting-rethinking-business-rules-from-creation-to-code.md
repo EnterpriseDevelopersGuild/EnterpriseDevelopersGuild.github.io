@@ -20,7 +20,7 @@ This talk is in C# and F# using Visual Studio and Azure.
 
 The meeting presenter is **Jamie Dixon**.
 
-Jamie Dixon has been writing code for as long as he can remember and has been getting paid to do it since 1995. He was using C# and javascript almost exclusively until discovering F# and, more recently, Python. Jamie now combines all four languages for the problem at hand. He has a passion for discovering overlooked gems in data sets and merging software engineering techniques to scientific computing. Jamie has a BSCS in Computer Science and a Masters in Public Health. He is the former Chair of his town’s Information Services Advisory Board and is an outspoken advocate for Open Data. He is a 4-time Microsoft MVP and the author of Mastering .NET Machine Learning. You can find him on Twitter at [@jamie\_dixon](http://www.twitter.com/jamie_dixon)
+Jamie Dixon has been writing code for as long as he can remember and has been getting paid to do it since 1995. He was using C# and javascript almost exclusively until discovering F# and, more recently, Python. Jamie now combines all four languages for the problem at hand. He has a passion for discovering overlooked gems in data sets and merging software engineering techniques to scientific computing. Jamie has a BSCS in Computer Science and a Masters in Public Health. He is the former Chair of his town’s Information Services Advisory Board and is an outspoken advocate for Open Data. He is a 4-time Microsoft MVP and the author of Mastering .NET Machine Learning. You can find him on Twitter at [@jamie\_dixon](https://twitter.com/jamie_dixon)
 
 The meeting sponsor is **Pratt & Miller Engineering**.
 

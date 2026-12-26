@@ -18,7 +18,7 @@ Join TEKsystems and us on Tuesday, May 22nd, at 6:00 PM in the Redwood Conferenc
 
 The meeting presenter is **Kevin Feasel**.
 
-Kevin Feasel is a Data Platform MVP and Engineering Manager of the Predictive Analytics team at ChannelAdvisor, where he specializes in T-SQL and R development, fighting with Kafka, and pulling rabbits out of hats on demand. He is the lead contributor to [Curated SQL](http://www.curatedsql.com), a contributing author to [Tribal SQL](http://www.tribalsql.com), and one of the contributors behind [We Speak Linux](http://www.wespeaklinux.com). A resident of Durham, North Carolina, he can be found cycling the trails along the triangle whenever the weather’s nice enough.
+Kevin Feasel is a Data Platform MVP and Engineering Manager of the Predictive Analytics team at ChannelAdvisor, where he specializes in T-SQL and R development, fighting with Kafka, and pulling rabbits out of hats on demand. He is the lead contributor to [Curated SQL](http://www.curatedsql.com), a contributing author to Tribal SQL, and one of the contributors behind [We Speak Linux](http://www.wespeaklinux.com). A resident of Durham, North Carolina, he can be found cycling the trails along the triangle whenever the weather’s nice enough.
 
 The meeting sponsor is **TEKsystems**.
 

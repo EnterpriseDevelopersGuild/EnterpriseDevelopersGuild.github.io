@@ -10,4 +10,4 @@ tags:
   - "Our #NewYearResolution"
 ---
 
-The latest Guild news, events, and developer community announcements for January 2015: Our #NewYearResolution & Community Calendar – [Developer Community Newsletter: January Edition](http://eepurl.com/baETP5)
+The latest Guild news, events, and developer community announcements for January 2015: Our #NewYearResolution & Community Calendar – Developer Community Newsletter: January Edition

@@ -19,7 +19,7 @@ Join us Tuesday, June 25, at 6:00 PM in the Mt. Kilimanjaro/Mt. Everest rooms of
 
 The meeting presenter is **Brian Hitney**.
 
-Brian Hitney is a Developer Evangelist with Microsoft Corporation focused on cloud computing. He frequently delivers presentations and works with local community groups and customers on emerging technologies, .NET, and developer tools. Prior to his Developer Evangelist role, Brian worked as a software engineer on a Windows team in Redmond, and before he joined Microsoft he helped build large scale e-commerce applications for various companies across the United States. Brian is based out of Greensboro, NC. You can read his blog at [www.structuretoobig.com](http://www.structuretoobig.com/).
+Brian Hitney is a Developer Evangelist with Microsoft Corporation focused on cloud computing. He frequently delivers presentations and works with local community groups and customers on emerging technologies, .NET, and developer tools. Prior to his Developer Evangelist role, Brian worked as a software engineer on a Windows team in Redmond, and before he joined Microsoft he helped build large scale e-commerce applications for various companies across the United States. Brian is based out of Greensboro, NC. You can read his blog at www.structuretoobig.com.
 
 The meeting is sponsored by **Signature Consultants**.
 

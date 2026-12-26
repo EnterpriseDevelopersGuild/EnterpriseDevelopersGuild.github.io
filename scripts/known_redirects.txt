@@ -1,0 +1,29 @@
+# Redirects to another site that are expected. Format: original site, new site.
+
+# Services that moved
+twitter.com                  x.com
+blogs.msdn.microsoft.com     devblogs.microsoft.com
+blogs.msdn.microsoft.com     learn.microsoft.com
+1drv.ms                      onedrive.live.com
+1drv.ms                      login.live.com        # OneDrive opens fine in a browser
+onedrive.live.com            login.live.com
+blogs.cpcc.edu               bpb-us-e1.wpmucdn.com
+
+# Link shorteners
+bit.ly                       github.com
+tinyurl.com                  github.com
+
+# Companies that merged or changed their name
+careers.lendingtree.com      lendingtree.com
+code-magazine.com            codemag.com
+rdacorp.com                  rdadigital.com
+sentryone.com                solarwinds.com
+sigconsult.com               dexian.com
+sqlsentry.net                solarwinds.com
+tekpartners.com              inspyrsolutions.com
+utcaerospacesystems.com      collinsaerospace.com
+
+# Personal sites that moved
+helloworldfilm.com           twainfilms.com
+jamessdixon.wordpress.com    jamessdixon.com
+wildermuth.com               blog.wildermuth.com

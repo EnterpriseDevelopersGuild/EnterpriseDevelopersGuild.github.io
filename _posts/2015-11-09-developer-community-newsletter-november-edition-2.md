@@ -8,4 +8,4 @@ tags:
   - "Developer Community Newsletter"
 ---
 
-The latest Guild news, events, and developer community announcements for November 2015: From Difficult to Delighted, 2016 Conference & Event Lineup, and Community Calendar – [Developer Community Newsletter: November Edition](http://eepurl.com/bFjnYr).
+The latest Guild news, events, and developer community announcements for November 2015: From Difficult to Delighted, 2016 Conference & Event Lineup, and Community Calendar – Developer Community Newsletter: November Edition.

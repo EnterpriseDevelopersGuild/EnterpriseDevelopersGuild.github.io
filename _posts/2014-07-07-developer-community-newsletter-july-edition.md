@@ -11,4 +11,4 @@ tags:
   - "July"
 ---
 
-Read the latest Guild news, events, and developer community announcements for July 2014: Introduction to Open XML & Blue Diamond Awards: [Developer Community Newsletter: July Edition](http://eepurl.com/YrI5T)
+Read the latest Guild news, events, and developer community announcements for July 2014: Introduction to Open XML & Blue Diamond Awards: Developer Community Newsletter: July Edition

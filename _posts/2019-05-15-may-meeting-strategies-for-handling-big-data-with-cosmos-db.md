@@ -37,4 +37,4 @@ Pinnacle Solutions Group is an IT consulting services firm specializing in Busin
 
 Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/261583083/) so we know how much food to order.
 
-**Downloads:** [Slides](http://bit.ly/CosmosBigData)
+**Downloads:** Slides (no longer available)

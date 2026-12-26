@@ -10,4 +10,4 @@ tags:
   - "National Computer Science Education Week"
 ---
 
-The latest Guild news, events, and developer community announcements for December 2015: #TechThanksCLT, National Computer Science Education Week, and Community Calendar – [Developer Community Newsletter: December Edition](http://eepurl.com/bHSDU9).
+The latest Guild news, events, and developer community announcements for December 2015: #TechThanksCLT, National Computer Science Education Week, and Community Calendar – Developer Community Newsletter: December Edition.
