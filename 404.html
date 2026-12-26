@@ -1,0 +1,14 @@
+---
+layout: single
+title: "Page not found"
+permalink: /404.html
+sitemap: false
+search: false
+---
+<p>That page isn’t part of the archive. Try the <a href="{{ '/archive/' | relative_url }}">full list of posts</a>, or go back to the <a href="{{ '/' | relative_url }}">homepage</a>.</p>
+<script>
+  // Three old WordPress URLs ended in an invisible character (U+200F) that Jekyll can't write to disk.
+  if (/%E2%80%8F/i.test(location.pathname)) {
+    location.replace(location.pathname.replace(/%E2%80%8F/gi, ""));
+  }
+</script>
