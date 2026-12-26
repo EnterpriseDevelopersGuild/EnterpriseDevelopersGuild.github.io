@@ -27,7 +27,7 @@ PARKED = re.compile(
     re.I,
 )
 DEAD_CODES = {"404", "410"}
-CURL_ERRORS = {6: "domain no longer exists", 47: "endless redirects", 60: "invalid certificate"}
+CURL_ERRORS = {6: "domain no longer exists", 60: "invalid certificate"}
 AGENT = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
          "(KHTML, like Gecko) Chrome/140.0 Safari/537.36")
 
