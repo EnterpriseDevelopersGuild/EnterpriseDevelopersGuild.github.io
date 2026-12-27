@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ["_posts/*.md", "*.md", "*.html", "_config.yml"]
 LINK = re.compile(r'\]\((https?://[^)\s]+)\)|(?:href=|url: )"(https?://[^"]+)"')
 OWN_SITE = {"developersguild.org"}
+ARCHIVES = {"web.archive.org"}  # permanent copies; too many to check without being blocked
 PARKED = re.compile(
     r'window\.location\.href\s*=\s*"/lander"|domain (?:name )?(?:\S+ )?is for sale|buy this domain'
     r"|group you're looking for doesn't exist",
@@ -42,7 +43,7 @@ def find_links():
         for path in glob.glob(str(ROOT / pattern)):
             for match in LINK.finditer(Path(path).read_text(encoding="utf-8")):
                 url = match[1] or match[2]
-                if host(url) not in OWN_SITE:
+                if host(url) not in OWN_SITE | ARCHIVES:
                     links[url].add(str(Path(path).relative_to(ROOT)))
     return links
 
