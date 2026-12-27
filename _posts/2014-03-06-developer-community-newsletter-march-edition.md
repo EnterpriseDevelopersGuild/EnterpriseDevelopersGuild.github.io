@@ -11,4 +11,4 @@ tags:
   - "March"
 ---
 
-Read the latest Guild news, events, and developer community announcements for March 2014: GruntJS, Call for Speakers, & Community Calendar: [Developer Community Newsletter: March Edition](http://eepurl.com/OXCJj)
+Read the latest Guild news, events, and developer community announcements for March 2014: GruntJS, Call for Speakers, & Community Calendar: Developer Community Newsletter: March Edition

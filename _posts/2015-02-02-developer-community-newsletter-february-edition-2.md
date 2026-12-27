@@ -11,4 +11,4 @@ tags:
   - "Spark Conference"
 ---
 
-The latest Guild news, events, and developer community announcements for February 2015: Spark Conference, Project Scientist, and Community Calendar – [Developer Community Newsletter: February Edition](http://eepurl.com/bc1R9j)
+The latest Guild news, events, and developer community announcements for February 2015: Spark Conference, Project Scientist, and Community Calendar – Developer Community Newsletter: February Edition

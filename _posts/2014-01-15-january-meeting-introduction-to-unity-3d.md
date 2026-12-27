@@ -17,7 +17,7 @@ We have decided to cancel tonight’s meeting.
 
 As you are likely aware, a winter storm is expected to come through the Charlotte-Mecklenburg area this afternoon/evening. We’ve been monitoring weather and road conditions throughout the morning to determine the best course of action. With safety at the forefront of our decision-making, we have decided to cancel tonight’s Guild meeting.
 
-We will work to reschedule Matt Duffield’s Introduction to Unity 3D for a future monthly Guild meeting. Please be sure to [join the new Guild mailing list](http://eepurl.com/I0SA9) for updates. Please be careful driving home and stay warm.
+We will work to reschedule Matt Duffield’s Introduction to Unity 3D for a future monthly Guild meeting. Please be sure to join the new Guild mailing list for updates. Please be careful driving home and stay warm.
 
 Best regards,
 

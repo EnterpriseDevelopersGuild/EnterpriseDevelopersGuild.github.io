@@ -12,4 +12,4 @@ tags:
   - "May"
 ---
 
-Read the latest Guild news, events, and developer community announcements for May 2014: Internet of Things, Call for Speakers, & Girl Develop It Charlotte: [Developer Community Newsletter: May Edition](http://eepurl.com/UsIDL)
+Read the latest Guild news, events, and developer community announcements for May 2014: Internet of Things, Call for Speakers, & Girl Develop It Charlotte: Developer Community Newsletter: May Edition

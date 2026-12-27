@@ -12,4 +12,4 @@ tags:
   - "Typescript+Angular-beyond basics"
 ---
 
-Read the latest Guild news, events, and developer community announcements for October 2014: Typescript+Angular-beyond basics, Geek Girl TechCon, and Blue Diamond Awards: [Developer Community Newsletter: October Edition](http://eepurl.com/6d8ij)
+Read the latest Guild news, events, and developer community announcements for October 2014: Typescript+Angular-beyond basics, Geek Girl TechCon, and Blue Diamond Awards: Developer Community Newsletter: October Edition

@@ -19,13 +19,13 @@ At one time or another, you have given us your email address. We want to make su
 
 Our emails will not only include the latest Guild news, events, and developer community announcements, it will also include:
 
-- Monthly meeting announcements (like the one we sent on the 15th – [http://eepurl.com/MptSL](http://eepurl.com/MptSL))
+- Monthly meeting announcements (like the one we sent on the 15th – http://eepurl.com/MptSL)
 - Invitations to conferences and special events
 - Exclusive discounts and free stuff
 
 If you’d rather not receive any further emails of this type from us, please contact us with the word “unsubscribe” in the subject. While we hate to see you go, we’ll immediately remove you from our list.
 
-If you would like to continue receiving emails from us, please click on the following link to join the new Guild mailing list: [http://eepurl.com/I0SA9](http://eepurl.com/I0SA9). The new mailing list is powered by [MailChimp](http://mailchimp.com/) who uses a [double opt-in](http://blog.mailchimp.com/opt-in-vs-confirmed-opt-in-vs-double-opt-in/) process. Be sure to check your email to confirm your subscription when prompted!
+If you would like to continue receiving emails from us, please click on the following link to join the new Guild mailing list: http://eepurl.com/I0SA9. The new mailing list is powered by [MailChimp](http://mailchimp.com/) who uses a double opt-in process. Be sure to check your email to confirm your subscription when prompted!
 
 Please contact us if you encounter any problems or have questions about the subscription process. We hope you’ll give us an opportunity to continue to communicate with you via email. Thanks and we look forward to seeing you soon at one of our monthly meetings!
 

@@ -25,6 +25,6 @@ The meeting is sponsored by **Logical Advantage**.
 
 Logical Advantage is a successful, results-oriented software consulting, application development and integration firm. Founded in 2003 and headquartered in Charlotte, North Carolina, Logical Advantage enables enterprise excellence through pragmatic software consulting, workforce solutions and proven application development.
 
-Logical Advantage delivers superior and measurable long-term results for its clients. We are a long-term partner and trusted advisor of choice for our clients and deliver full Software Development Life Cycle (SDLC) services, from recommending solutions and concepts to implementation to ongoing support. Learn more at [www.logicaladvantage.com](http://www.logicaladvantage.com/).
+Logical Advantage delivers superior and measurable long-term results for its clients. We are a long-term partner and trusted advisor of choice for our clients and deliver full Software Development Life Cycle (SDLC) services, from recommending solutions and concepts to implementation to ongoing support. Learn more at www.logicaladvantage.com.
 
 **Downloads:** [Slides and Code](https://github.com/james-huston/enterprise-angular-directives-demo) (*Note: You can view the slides by cloning the repository to your local machine. Then open ..\\enterprise-angular-directives-demo\\presentation\\angularjs\_and\_scope\\index.html in your browser.*)

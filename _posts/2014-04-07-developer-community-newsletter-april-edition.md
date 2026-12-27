@@ -11,4 +11,4 @@ tags:
   - "Developer Community Newsletter"
 ---
 
-Read the latest Guild news, events, and developer community announcements for April 2014: CryptoCurrencies, Carolina Code Camp, & Community Calendar: [Developer Community Newsletter: April Edition](http://eepurl.com/R6oH9)
+Read the latest Guild news, events, and developer community announcements for April 2014: CryptoCurrencies, Carolina Code Camp, & Community Calendar: Developer Community Newsletter: April Edition

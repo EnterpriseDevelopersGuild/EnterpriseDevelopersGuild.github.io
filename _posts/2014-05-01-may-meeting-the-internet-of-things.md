@@ -30,7 +30,7 @@ My killer IoT projects
 7. Transmit IR signals to control TV and music from a website
 8. Scare the kids at Halloween with ghost and monsters that are controlled from a mobile app and interact with the kids through the Microsoft Kinect vision system
 
-Microsoft Channel 9 Coding4Fun has featured my projects 6 times. See Microsoft Channel 9’s latest blog post on my project Home Automation with a little help from Netduino, Microsoft Kinect Point Cloud and Speech Recognition: [http://channel9.msdn.com/coding4fun/blog/Home-Automation-with-a-little-help-from-Netduino-Microsoft-Kinect-Point-Cloud-and-Speech-Recognition](http://channel9.msdn.com/coding4fun/blog/Home-Automation-with-a-little-help-from-Netduino-Microsoft-Kinect-Point-Cloud-and-Speech-Recognition)
+Microsoft Channel 9 Coding4Fun has featured my projects 6 times. See Microsoft Channel 9’s latest blog post on my project Home Automation with a little help from Netduino, Microsoft Kinect Point Cloud and Speech Recognition: http://channel9.msdn.com/coding4fun/blog/Home-Automation-with-a-little-help-from-Netduino-Microsoft-Kinect-Point-Cloud-and-Speech-Recognition
 
 My articles and videos on the topic have a combined total of nearly 400,000 views and I have all of the code available in open source projects.
 
@@ -38,7 +38,7 @@ The meeting presenter is **Dan Thyer**.
 
 Dan graduated summa cum laude from North Carolina State University with dual degrees in Electrical Engineering and Computer Engineering. Dan attended NC State on full scholarship program with General Motors. After working with GM, Dan served as application development director for the largest Microsoft Business Solutions Partner in the Carolinas. During this time, Dan’s team won two Microsoft Pinnacle awards. For the past 11 years, as Co-Founder and Chief Technology Officer of, Logical Advantage (www.logicaladvantage.com), a software consulting business, Dan has successfully architected and delivered web-based and mobile applications for many Fortune 500 companies. Dan focuses his energies on emerging technologies, and ensuring that all projects are architected to meet the client’s current and future needs. Dan collaborates with his architects to create technical standards, including coding standards, tools, and platforms. He holds a leadership role in the local Microsoft Enterprise Developer’s Guild and has been on the steering committee for over a dozen years.
 
-When Dan is not being CTO, he is building cool stuff and writing articles about it. You can read his blog at [Logical Advantage](http://www.logicaladvantage.com/) and follow him on Twitter at [@logicaldan](http://twitter.com/logicaldan).
+When Dan is not being CTO, he is building cool stuff and writing articles about it. You can read his blog at Logical Advantage and follow him on Twitter at [@logicaldan](https://twitter.com/logicaldan).
 
 The meeting is sponsored by **Mindseeker**.
 

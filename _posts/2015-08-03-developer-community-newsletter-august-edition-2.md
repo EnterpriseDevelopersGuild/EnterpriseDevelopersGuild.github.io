@@ -12,4 +12,4 @@ tags:
   - "VSO"
 ---
 
-The latest Guild news, events, and developer community announcements for August 2015: DevOps with VSO and TFS, Blend Conference, and Community Calendar – [Developer Community Newsletter: August Edition](http://eepurl.com/buWALX).
+The latest Guild news, events, and developer community announcements for August 2015: DevOps with VSO and TFS, Blend Conference, and Community Calendar – Developer Community Newsletter: August Edition.

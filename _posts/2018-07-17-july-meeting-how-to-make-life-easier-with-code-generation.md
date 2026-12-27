@@ -23,6 +23,6 @@ Graham Kerswell is currently based in Mooresville NC working in the Banking sect
 
 The meeting sponsor is **Cardinal Solutions**.
 
-Cardinal Solutions delivers digital solutions across cloud, data and analytics, mobile, and web. We have 500 employees in seven offices who use an Agile process to collaborate with clients across the country, delivering the right solutions that users embrace, and providing strategic guidance and training to help advance businesses. Learn more at [www.cardinalsolutions.com](http://www.cardinalsolutions.com/).
+Cardinal Solutions delivers digital solutions across cloud, data and analytics, mobile, and web. We have 500 employees in seven offices who use an Agile process to collaborate with clients across the country, delivering the right solutions that users embrace, and providing strategic guidance and training to help advance businesses. Learn more at www.cardinalsolutions.com.
 
 Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/250285485/) so we know how much food to order.

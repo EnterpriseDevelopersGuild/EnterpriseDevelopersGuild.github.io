@@ -36,5 +36,3 @@ The meeting sponsor is **Pinnacle Solutions Group**.
 Pinnacle Solutions Group is an IT consulting services firm specializing in Business Intelligence, Mobile Solutions, E-Business Solutions, and custom solutions, providing IT services for companies in the Charlotte and Cincinnati regions. Pinnacle Solutions Group is an IT consulting firm comprised of seasoned and exceptional IT consulting professionals with the business acumen to communicate across levels of management as well as the technical experience to design and implement technical solutions that meet specific business needs. We build partnerships with our clients through integrity, honesty, and service. In essence, we are focused on providing the type of value for a business partnership that the Charlotte and Cincinnati IT market demands. Learn more at [www.pinnsg.com](http://www.pinnsg.com/).
 
 Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/261583083/) so we know how much food to order.
-
-**Downloads:** [Slides](http://bit.ly/CosmosBigData)

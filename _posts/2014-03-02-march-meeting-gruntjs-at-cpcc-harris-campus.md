@@ -22,8 +22,6 @@ The meeting will be held at the **CPCC Harris Campus**:
 3210 CPCC Harris Campus Dr.\\
 Charlotte, NC 28208
 
-[Directions](http://www.cpcc.edu/campuses/harris/directions-map)
-
 Access to the *Harris I Auditorium* is through the main entrance for the building on the right.
 
 [![CPCC Harris Campus]({{ "/wp-content/uploads/2014/03/harris-campus-map.jpg" | relative_url }})](http://blogs.cpcc.edu/cpcctoday/files/2012/07/harris-campus-map2.jpg)
@@ -36,7 +34,7 @@ During his 14 year career Derik has worked in many different industries ranging 
 
 Derik has been awarded the Microsoft MVP in C# for the past 6 years. Along with being an MVP he is also a member of the ASPInsiders group. Derik is also a Pluralsight Author with multiple course under his belt. He is a community leader, helping to organize events such as Chicago Codeapalooza, Chicago Code Camp and the Raleigh Code Camp.
 
-Outside of his day job you can find Derik hanging out with his beautiful wife Tiffany and his 2 awesome boys Brendan and Ryan. You can read his blog at [devlicio.us/blogs/derik\_whittaker](http://devlicio.us/blogs/derik_whittaker/) and follow him on Twitter at [@DerikWhittaker](https://twitter.com/derikwhittaker).
+Outside of his day job you can find Derik hanging out with his beautiful wife Tiffany and his 2 awesome boys Brendan and Ryan. You can read his blog at devlicio.us/blogs/derik\_whittaker and follow him on Twitter at [@DerikWhittaker](https://twitter.com/derikwhittaker).
 
 The meeting is sponsored by **The Select Group**.
 

@@ -77,4 +77,4 @@ sass:
   quiet_deps: true
   silence_deprecations: [import]
 
-exclude: [vendor, Gemfile, Gemfile.lock, README.md]
+exclude: [vendor, scripts, Gemfile, Gemfile.lock, README.md]

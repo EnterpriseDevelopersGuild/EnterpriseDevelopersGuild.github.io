@@ -8,7 +8,7 @@ tags:
   - "Guild"
 ---
 
-> Editor’s Note: This article was originally written and [published](http://logicaladvantage.com/news_post/enterprise-developers-guild-enriching-the-it-talent-in-the-carolinas/) by Logical Advantage. We would like to thank them for their kind words and effort to research our undocumented history.
+> Editor’s Note: This article was originally written and published by Logical Advantage. We would like to thank them for their kind words and effort to research our undocumented history.
 
 It seems the buzz around the IT industry lately has been largely focused on the supply and demand issues for trained talent. What many don’t realize is that training in the technology sector doesn’t simply end when you’ve received your diploma.
 
@@ -32,7 +32,7 @@ As the program evolved, user groups from around the region took interest, prompt
 
 Since its pilot, the trademark event experienced monumental growth, with an initial attendance of 100 guests to its current attendance of nearly 300. Additionally, the agenda has seen many upgrades, including the integration of hands-on labs and informal “Chalk Talks” hosted by Microsoft MVP’s authors, and of course, local developers.
 
-The Enterprise Developers Guild and Carolina Code Camp owe much of their success to the support of key individuals and organizations such as [Logical Advantage](http://www.logicaladvantage.com/). Logical Advantage has been an active sponsor of the association’s efforts for over a decade, providing credible speakers, and a relentless amount of pizza for the monthly gatherings. [Dan Thyer](https://twitter.com/LogicalDan), CTO and Co-founder of Logical Advantage, along with the firm’s Senior .Net Developer, Mark Wilson, are both prideful members of the steering committee, and go above and beyond their roles, hosting the group’s website, and holding elite positions within their parliament.
+The Enterprise Developers Guild and Carolina Code Camp owe much of their success to the support of key individuals and organizations such as Logical Advantage. Logical Advantage has been an active sponsor of the association’s efforts for over a decade, providing credible speakers, and a relentless amount of pizza for the monthly gatherings. [Dan Thyer](https://twitter.com/LogicalDan), CTO and Co-founder of Logical Advantage, along with the firm’s Senior .Net Developer, Mark Wilson, are both prideful members of the steering committee, and go above and beyond their roles, hosting the group’s website, and holding elite positions within their parliament.
 
 But Logical Advantage owes a lot to The Enterprise Developers Guild. You see, in it’s early years, Thyer, held a dynamic presentation on an asp.net technology at one of the monthly meetings. That evening the Thyer’s skills sparked the interest of someone monumental – Logical Advantage’s first client. Since that night, Logical Advantage has been one of the fastest growing IT consulting firms in the area.
 

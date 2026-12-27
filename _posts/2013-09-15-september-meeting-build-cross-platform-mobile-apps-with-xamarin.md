@@ -18,7 +18,7 @@ Join us Tuesday, September 24, at 6:00 PM in the Mt. Kilimanjaro/Mt. Everest roo
 
 The meeting presenter is **Peter Mourfield**.
 
-Peter Mourfield has been developing software for nearly 20 years and currently works for TaxSlayer.com, an online income tax preparation web site. Peter leads the Augusta Developers Guild, is an ASP Insider, and holds a number of certifications including; Microsoft Certified Professional Developer (MCPD) in Web Development and a Certified SCRUM Master. You can follow him on Twitter at @pmourfield and read his blog at [www.mourfield.com](http://www.mourfield.com).
+Peter Mourfield has been developing software for nearly 20 years and currently works for TaxSlayer.com, an online income tax preparation web site. Peter leads the Augusta Developers Guild, is an ASP Insider, and holds a number of certifications including; Microsoft Certified Professional Developer (MCPD) in Web Development and a Certified SCRUM Master. You can follow him on Twitter at @pmourfield and read his blog at www.mourfield.com.
 
 The meeting is sponsored by **Signature Consultants**.
 

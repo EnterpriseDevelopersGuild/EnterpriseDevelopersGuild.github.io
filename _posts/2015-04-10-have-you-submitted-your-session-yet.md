@@ -8,7 +8,7 @@ tags:
   - "Spark Conference"
 ---
 
-[![Spark Conference]({{ "/wp-content/uploads/2015/04/sparkc_logo_02.png" | relative_url }})](http://sparkconf.org/)
+![Spark Conference]({{ "/wp-content/uploads/2015/04/sparkc_logo_02.png" | relative_url }})
 
 ### Call for Participation Ends April 12
 
@@ -24,10 +24,10 @@ As a reminder, they are looking for topics in the following general tracks:
 - **STEM** — Sessions for K-12 students interested in science, technology, engineering, and mathematics.
 - **Panel Discussion** — Discussions that you will be organizing to discuss one of the tracks above.
 
-The deadline for submitting sessions is Sunday, April 12, 2015 at 24:00 EDT. Speaker selection will be announced toward the end of April, before tickets go on sale. To learn more about becoming a speaker at the 2015 Spark Conference, please visit [www.sparkconf.org/session](http://sparkconf.org/session).
+The deadline for submitting sessions is Sunday, April 12, 2015 at 24:00 EDT. Speaker selection will be announced toward the end of April, before tickets go on sale. To learn more about becoming a speaker at the 2015 Spark Conference, please visit www.sparkconf.org/session.
 
 ---
 
 ### We *Love* Our **Sponsors**
 
-This conference would not be possible without the support of our sponsors. For that, we love our sponsors. Please take few moments to thank them for their support. Let them know that we appreciate their contributions. To learn more about becoming a sponsor of this incredible networking opportunity, please visit [www.sparkconf.org/sponsor](http://sparkconf.org/sponsor).
+This conference would not be possible without the support of our sponsors. For that, we love our sponsors. Please take few moments to thank them for their support. Let them know that we appreciate their contributions. To learn more about becoming a sponsor of this incredible networking opportunity, please visit www.sparkconf.org/sponsor.

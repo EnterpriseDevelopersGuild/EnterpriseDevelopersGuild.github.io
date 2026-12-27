@@ -11,4 +11,4 @@ tags:
   - "March"
 ---
 
-The latest Guild news, events, and developer community announcements for March 2015: Kendo ❤ Angular and Community Calendar – [Developer Community Newsletter: March Edition](http://eepurl.com/bfNIR5)
+The latest Guild news, events, and developer community announcements for March 2015: Kendo ❤ Angular and Community Calendar – Developer Community Newsletter: March Edition

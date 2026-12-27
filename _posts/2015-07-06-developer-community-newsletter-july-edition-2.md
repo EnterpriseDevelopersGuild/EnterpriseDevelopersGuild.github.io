@@ -11,4 +11,4 @@ tags:
   - "SQL Server"
 ---
 
-The latest Guild news, events, and developer community announcements for July 2015: SQL Server Replication, Blend Conference, and Community Calendar – [Developer Community Newsletter: July Edition](http://eepurl.com/bsrRxr)
+The latest Guild news, events, and developer community announcements for July 2015: SQL Server Replication, Blend Conference, and Community Calendar – Developer Community Newsletter: July Edition

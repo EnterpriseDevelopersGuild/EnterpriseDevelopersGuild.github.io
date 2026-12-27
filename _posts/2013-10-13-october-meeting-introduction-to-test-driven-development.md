@@ -26,4 +26,4 @@ Shamrock Search Associates is a premier recruiting firm that delivers qualified,
 
 Shamrock Search Associates take pride in “listening” to what our customers need while providing the best quality customer service. We provide a trusted, consultative service by truly listening to the needs of our clients and candidates. Our ability to really listen combined with our high level of customer service creates a partnership that is unmatched.
 
-Shamrock Search Associates understands “today’s talent is tomorrow’s success.” Located in the Greater Charlotte, NC area, we are a Woman Business Enterprise (WBE) that has built long term and growing relationships by being a trusted resource partner. Learn more at [www.shamrocksearch.com](http://www.shamrocksearch.com).
+Shamrock Search Associates understands “today’s talent is tomorrow’s success.” Located in the Greater Charlotte, NC area, we are a Woman Business Enterprise (WBE) that has built long term and growing relationships by being a trusted resource partner. Learn more at www.shamrocksearch.com.

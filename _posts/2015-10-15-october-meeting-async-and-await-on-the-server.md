@@ -21,6 +21,6 @@ Doug Jones has been developing software for about a decade. He is currently a de
 
 The meeting is sponsored by **Logical Advantage**.
 
-Our mission is to partner with our clients to provide strategies and solutions that maximize the ROI of Enterprise Asset Intelligence and Human Capital Development. Learn more at [www.logicaladvantage.com](http://logicaladvantage.com/).
+Our mission is to partner with our clients to provide strategies and solutions that maximize the ROI of Enterprise Asset Intelligence and Human Capital Development. Learn more at www.logicaladvantage.com.
 
 Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/219603170/) so we know how much food to order.

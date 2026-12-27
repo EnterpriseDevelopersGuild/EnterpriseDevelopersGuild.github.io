@@ -28,3 +28,13 @@ Meeting posts list the date, speakers, and sponsor under `meeting:` in their fro
 ## Deploying
 
 Pushing to `main` runs `.github/workflows/pages.yml`, which builds and publishes the site.
+
+## Checking links
+
+`.github/workflows/link-check.yml` checks every external link on the 1st of each month and opens an issue if any are broken or now lead to a different site. To run it yourself:
+
+```bash
+python3 scripts/check_links.py
+```
+
+If a flagged redirect is fine, add it to `scripts/known_redirects.txt`.

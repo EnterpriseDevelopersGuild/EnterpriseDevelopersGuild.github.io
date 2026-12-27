@@ -10,7 +10,7 @@ header:
   image: /wp-content/uploads/2017/01/guild200_01.jpg
 ---
 
-> Editor’s Note: This article was originally written and [published](http://logicaladvantage.com/news_post/developers-guild-hosts-200th-meeting/) by Logical Advantage.
+> Editor’s Note: This article was originally written and published by Logical Advantage.
 
 On January 24th, 2017, the Enterprise Developers Guild celebrated their 200th meeting with a full house.
 
@@ -66,4 +66,4 @@ To get involved, come to meetings, ask questions, network with other local devel
 
 The Guild meets the fourth Tuesday of every month, except December, at the Microsoft Office in Charlotte, North Carolina. Free guest parking is available in designated spots at the front of the buildings. Meetings are from 6:00 to 8:00 PM. Food and drinks are free courtesy of our meeting host.
 
-For more information about the Guild, please visit [www.developersguild.org]({{ "/" | relative_url }}), or [join their Meetup group](https://www.meetup.com/Enterprise-Developers-Guild).
+For more information about the Guild, please visit [www.developersguild.org]({{ "/" | relative_url }}), or join their Meetup group.
