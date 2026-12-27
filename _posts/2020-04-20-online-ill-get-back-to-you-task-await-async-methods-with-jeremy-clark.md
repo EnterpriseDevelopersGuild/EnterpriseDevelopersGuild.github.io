@@ -27,4 +27,4 @@ Headquartered in Fort Lauderdale, Florida, Signature Consultants was established
 
 Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/270014033/).
 
-**Downloads:** [Slides & Code](https://github.com/jeremybytes/using-task-core3)
+**Downloads:** [Slides & Code](https://github.com/jeremybytes/using-task-core3) \| [Recording](https://youtu.be/alWhAXKR8xM)
