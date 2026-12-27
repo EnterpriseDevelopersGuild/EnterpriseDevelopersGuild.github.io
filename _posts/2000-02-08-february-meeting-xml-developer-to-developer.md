@@ -17,4 +17,4 @@ We are kicking off the New Year with our new Developer-To-Developer (D2D) presen
 
 We begin this year with Bill Jones and Steve Senterfit presenting XML development using Visual Basic 6.0. XML is sweeping through the enterprise development arena. Using XML to swap data and persist objects are red-hot topics for all of us. Steve will give us an overview of XML and discuss how he is using in to pass legacy data across his network. Bill will take us through some code samples to show us how to begin to put the theory into practice.
 
-*Restored from the [Internet Archive](https://web.archive.org/web/20020212093711/http://www.developersguild.org:80/meetings/20000111.htm). Registration details, contact information, and old links were left out. The schedule lists this talk for both January and February 2000.*
+*Restored from the [Internet Archive](https://web.archive.org/web/20020212093711/http://www.developersguild.org:80/meetings/20000111.htm). Registration details, contact information, and old links were left out. The schedule also lists this talk for January 2000, but the announcement is for February 8.*
