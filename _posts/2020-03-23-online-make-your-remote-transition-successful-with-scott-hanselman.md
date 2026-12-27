@@ -34,17 +34,6 @@ As a member of the TEKsystems Microsoft Technologies Practice, you will have acc
 
 People are at the heart of every successful business initiative. At TEKsystems, we understand people. Every year we deploy over 80,000 IT professionals at 6,000 sites across North America, Europe, and Asia. Our deep insights into IT human capital management enable us to help our clients achieve their business goals – while optimizing their IT workforce strategies. We provide IT staffing solutions, IT talent management expertise, and IT services to help our clients plan, build, and run their critical business initiatives. Through our range of quality-focused delivery models, we meet our clients where they are and take them where they want to go, the way they want to get there. Learn more at [http://www.teksystems.com](http://www.teksystems.com)
 
-Please click the link below to join the webinar:\\
-[https://zoom.us/j/585293959](https://zoom.us/j/585293959)
-
-Or iPhone one-tap :\\
-US: +19292056099,,585293959# or +13126266799,,585293959#\\
-Or Telephone:\\
-Dial(for higher quality, dial a number based on your current location):\\
-US: +1 929 205 6099 or +1 312 626 6799 or +1 301 715 8592 or +1 346 248 7799 or +1 669 900 6833 or +1 253 215 8782\\
-Webinar ID: 585 293 959\\
-International numbers available: [https://zoom.us/u/alq8C2Ogp](https://zoom.us/u/alq8C2Ogp)
-
 Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/269639101/).
 
 **Downloads:** [Recording](https://fb.watch/kGGyrDthMg/)

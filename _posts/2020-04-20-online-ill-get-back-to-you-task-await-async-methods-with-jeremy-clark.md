@@ -25,24 +25,6 @@ The meeting sponsor is **Signature Consultants**.
 
 Headquartered in Fort Lauderdale, Florida, Signature Consultants was established in 1997 with a singular focus: to provide clients and consultants with superior staffing solutions. For the ninth consecutive year, Signature was voted as one of the “Best Staffing Firms to Work For” and is now the 14th largest IT staffing firm in the United States (source: Staffing Industry Analysts). With 28 locations throughout North America, Signature annually deploys thousands of consultants to support, run, and manage their clients’ technology needs. Signature offers IT staffing, consulting, managed solutions, and direct placement services. For more information on the company, please visit [http://www.sigconsult.com](http://www.sigconsult.com).
 
-Please click the link below to join the webinar:\\
-[https://zoom.us/j/98265571357](https://zoom.us/j/98265571357)
-
-Or iPhone one-tap:\\
-+19292056099,,98265571357# US (New York)\\
-+13126266799,,98265571357# US (Chicago)
-
-Or Telephone:\\
-Dial(for higher quality, dial a number based on your current location):\\
-+1 929 205 6099 US (New York)\\
-+1 312 626 6799 US (Chicago)\\
-+1 669 900 6833 US (San Jose)\\
-+1 253 215 8782 US (Washington)\\
-+1 301 715 8592 US (Maryland)\\
-+1 346 248 7799 US (Houston)\\
-Meeting ID: 982 6557 1357\\
-International numbers available: [https://zoom.us/u/alq8C2Ogp](https://zoom.us/u/alq8C2Ogp)
-
 Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/270014033/).
 
 **Downloads:** [Slides & Code](https://github.com/jeremybytes/using-task-core3) \| [Recording](https://fb.watch/kGGmYnMN2p/)

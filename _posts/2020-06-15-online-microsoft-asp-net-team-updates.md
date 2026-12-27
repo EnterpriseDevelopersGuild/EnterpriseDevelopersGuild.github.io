@@ -29,6 +29,4 @@ Other special guests will pop in briefly during the meeting. You will have to jo
 
 The meeting sponsor is **Microsoft**.
 
-Please click the link below to join the webinar: [https://teams.microsoft.com/l/meetup-join/19%3ameeting\_OTcxODRhOWUtMTkzMi00YjM5LTg5NWUtYWE2Y2E4MDk5NWVj%40thread.v2/0?context=%7b%22Tid%22%3a%22cb9bec90-76b1-4992-96fe-d8d470564931%22%2c%2](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTcxODRhOWUtMTkzMi00YjM5LTg5NWUtYWE2Y2E4MDk5NWVj%40thread.v2/0?context=%7b%22Tid%22%3a%22cb9bec90-76b1-4992-96fe-d8d470564931%22%2c%2)
-
 Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/271381413/).

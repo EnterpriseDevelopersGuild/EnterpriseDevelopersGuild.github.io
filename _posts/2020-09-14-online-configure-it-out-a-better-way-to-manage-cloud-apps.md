@@ -29,7 +29,4 @@ The meeting sponsor is **Insight Digital Innovation**.
 Insight DI is a services firm specializing in Cloud Enablement, Data & AI, Intelligent Apps, IoT & Smart Edge, DevOps, Digital Strategy, and Transformational Services, providing services for companies globally.\\
 Learn more at [https://www.insight.com/en\_US/what-we-do/digital-innovation.html](https://www.insight.com/en_US/what-we-do/digital-innovation.html)
 
-Please click the link below to join the webinar:\\
-[https://teams.microsoft.com/l/meetup-join/19%3ameeting\_NmE4ODA1N2ItZWEwZS00NmZkLTgyZTMtYTdiM2U5OWE1OGZm%40thread.v2/0?context=%7b%22Tid%22%3a%22cb9bec90-76b1-4992-96fe-d8d470564931%22%2c%22Oid%22%3a%221e037519-e0f0-454a-828a-3878b1cd7e03%22%7d](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NmE4ODA1N2ItZWEwZS00NmZkLTgyZTMtYTdiM2U5OWE1OGZm%40thread.v2/0?context=%7b%22Tid%22%3a%22cb9bec90-76b1-4992-96fe-d8d470564931%22%2c%22Oid%22%3a%221e037519-e0f0-454a-828a-3878b1cd7e03%22%7d)
-
 Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/273273036/).
