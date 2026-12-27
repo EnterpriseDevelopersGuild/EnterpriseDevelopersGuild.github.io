@@ -5,7 +5,6 @@ categories:
   - "Local Events"
 tags:
   - "Carolina Code Camp"
-  - "Downloads"
 meeting:
   date: "2011-05-14"
   sponsor: "Microsoft, CPCC, Logical Advantage, Lash Group, CapTech, DiscountASP.NET, ComponentOne, TEKsystems, Titanium Crowbar, Syncfusion, Telerik, Queen Associates, Coca-Cola Bottling Co. Consolidated, Typemock"
@@ -18,7 +17,5 @@ Get in-depth exposure to exciting new developer technologies. Sessions will rang
 Because you’ll return to the office with cutting-edge insights and expertise that will make life easier for you (and everyone else) at work. Need we say more?
 
 The Code Camp was held at the CPCC Levine Campus in Matthews, NC, from 8:00 AM to 5:00 PM.
-
-**Downloads:** [Schedule](https://web.archive.org/web/20120121151605/http://codecamp.developersguild.org/assets/Carolina%20Code%20Camp%202011%20-%20Schedule.pdf)
 
 *Restored from the [Internet Archive](https://web.archive.org/web/20110927234940/http://codecamp.developersguild.org/). Registration details, contact information, and old links were left out.*
