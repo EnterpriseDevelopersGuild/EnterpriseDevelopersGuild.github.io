@@ -18,7 +18,7 @@ While you are at it, here are some other ways you can connect with the Guild and
 - Follow the NEW Guild website: [www.developersguild.org]({{ "/" | relative_url }})
 - Follow us on Twitter: [twitter.com/DevelopersGuild](https://twitter.com/DevelopersGuild)
 - Like our NEW page on Facebook: [www.facebook.com/DevelopersGuildOrg](https://www.facebook.com/DevelopersGuildOrg)
-- Like the Carolina Code Camp on Facebook: [www.facebook.com/CarolinaCodeCamp](https://www.facebook.com/CarolinaCodeCamp)
+- Like the Carolina Code Camp on Facebook: www.facebook.com/CarolinaCodeCamp
 - +1 us on Google+: www.google.com/+DevelopersGuildOrg
 - Join our LinkedIn Group: [www.linkedin.com/groups?gid=99100](http://www.linkedin.com/groups?gid=99100)
 

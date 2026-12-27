@@ -27,5 +27,3 @@ The meeting sponsor is **Signature Consultants**.
 Signature Consultants started in 1997 with a singular focus: Provide our clients and consultants with superior staffing solutions. At Signature Consultants, it’s not just about the bottom line; it’s about the people. We focus on the relationships we have with our clients, consultants, and candidates. Our motto, “Getting IT Right,” is reflected in every aspect of our company – it guides our decisions and actions and ensures that our consultants and clients always come first. As a result of these efforts, Signature has been recognized as one of the best staffing companies to work (over the last seven years by Staffing Analyst International). Learn more at [http://www.sigconsult.com](http://www.sigconsult.com).
 
 Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/267787961/) so we know how much food to order.
-
-**Downloads:** Slides (no longer available)
