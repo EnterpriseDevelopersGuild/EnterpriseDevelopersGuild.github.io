@@ -57,3 +57,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: gh workflow enable link-check.yml
+
+      # Turns the README badge red until the links are fixed.
+      - name: Fail if links are broken
+        if: github.event_name != 'pull_request' && steps.links.outputs.broken != '0'
+        run: |
+          echo "Broken links found. See the open issue for the list."
+          exit 1
