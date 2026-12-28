@@ -1,5 +1,8 @@
 # Enterprise Developers Guild
 
+[![Website status](https://img.shields.io/website?url=https%3A%2F%2Fdevelopersguild.org&label=website)](https://developersguild.org)
+[![Link check](https://github.com/EnterpriseDevelopersGuild/EnterpriseDevelopersGuild.github.io/actions/workflows/link-check.yml/badge.svg?branch=main)](https://github.com/EnterpriseDevelopersGuild/EnterpriseDevelopersGuild.github.io/actions/workflows/link-check.yml)
+
 **<https://developersguild.org>**
 
 The archive of the Enterprise Developers Guild, a volunteer user group for Microsoft-centric developers in Charlotte, North Carolina. The Guild met from 1998 to 2020 and closed in 2023.
@@ -66,7 +69,7 @@ Merging runs `.github/workflows/pages.yml`, which publishes the site.
 
 ## Checking links to other sites
 
-`.github/workflows/link-check.yml` checks every external link on the 1st of each month and opens an issue if any are broken or now lead to a different site. To run it yourself:
+`.github/workflows/link-check.yml` checks every external link on the 1st of each month and opens an issue if any are broken or now lead to a different site. The badge at the top turns red until they're fixed. To run it yourself:
 
 ```bash
 python3 scripts/check_links.py
