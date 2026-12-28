@@ -6,8 +6,12 @@
 Exits 1 if any link needs attention. A link that redirects to a different site
 is reported too, because expired domains are often bought and reused. Redirects
 that are fine are listed in scripts/known_redirects.txt.
+
+Set RETRY_WAIT to a number of seconds to wait that long and then check any
+broken links once more, so a short outage isn't reported.
 """
 import glob
+import os
 import re
 import subprocess
 import sys
@@ -89,6 +93,19 @@ def check_host(urls, known):
     return results
 
 
+def check(urls, known):
+    by_host = defaultdict(list)
+    for url in urls:
+        by_host[host(url)].append(url)
+    # At most three requests at a time to any one site
+    jobs = [urls[i::3] for urls in by_host.values() for i in range(3) if urls[i::3]]
+    results = {}
+    with ThreadPoolExecutor(16) as pool:
+        for part in pool.map(lambda urls: check_host(urls, known), sorted(jobs, key=len, reverse=True)):
+            results.update(part)
+    return results
+
+
 def table(rows, links):
     lines = ["| Link | Problem | Found in |", "| --- | --- | --- |"]
     for url, reason in sorted(rows):
@@ -99,15 +116,13 @@ def table(rows, links):
 
 def main():
     links, known = find_links(), known_redirects()
-    by_host = defaultdict(list)
-    for url in links:
-        by_host[host(url)].append(url)
-    # At most three requests at a time to any one site
-    jobs = [urls[i::3] for urls in by_host.values() for i in range(3) if urls[i::3]]
-    results = {}
-    with ThreadPoolExecutor(16) as pool:
-        for part in pool.map(lambda urls: check_host(urls, known), sorted(jobs, key=len, reverse=True)):
-            results.update(part)
+    results = check(links, known)
+    failed = [url for url, (state, _) in results.items() if state == "broken"]
+    wait = int(os.environ.get("RETRY_WAIT") or 0)
+    if failed and wait:
+        print(f"Checking {len(failed)} broken links again in {wait} seconds", flush=True)
+        time.sleep(wait)
+        results.update(check(failed, known))
 
     broken = [(url, why) for url, (state, why) in results.items() if state == "broken"]
     unsure = [(url, why) for url, (state, why) in results.items() if state == "unsure"]
