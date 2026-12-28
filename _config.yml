@@ -8,7 +8,7 @@ baseurl: ""
 repository: "EnterpriseDevelopersGuild/EnterpriseDevelopersGuild.github.io"
 
 theme: minimal-mistakes-jekyll
-logo: "/assets/images/logo.png"
+logo: "/assets/images/logo.svg"
 og_image: "/assets/images/guild-meeting.jpg"
 search: true
 search_full_content: true

@@ -8,7 +8,7 @@ tags:
   - "Spark Conference"
 ---
 
-![Spark Conference]({{ "/wp-content/uploads/2015/04/sparkc_logo_02.png" | relative_url }})
+![Spark Conference]({{ "/wp-content/uploads/2015/04/sparkc_logo_02.png" | relative_url }}){: width="3300" height="2550"}
 
 ### Spark Conference will offer unparalleled training for developers.
 

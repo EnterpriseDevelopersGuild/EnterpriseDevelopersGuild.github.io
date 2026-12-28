@@ -1,0 +1,11 @@
+{% comment %}
+  Replaces the theme's version, which leaves out the photo's size, so the page
+  moved when the photo loaded. Posts set these under "header":
+    image, image_width, image_height
+    image_copies: widths of smaller copies, saved as photo-800.jpg and so on
+{% endcomment %}
+{% assign header = page.header %}
+<div class="page__hero">
+  <img src="{{ header.image | relative_url }}" alt="{{ page.title | strip_html | escape_once }}" class="page__hero-image" width="{{ header.image_width }}" height="{{ header.image_height }}" style="--width: {{ header.image_width }}; --height: {{ header.image_height }}"
+    {%- if header.image_copies %} sizes="(max-width: 1106px) 100vw, 1106px" srcset="{% for w in header.image_copies %}{% capture end %}-{{ w }}.jpg{% endcapture %}{{ header.image | replace: '.jpg', end | relative_url }} {{ w }}w, {% endfor %}{{ header.image | relative_url }} {{ header.image_width }}w"{% endif %}>
+</div>

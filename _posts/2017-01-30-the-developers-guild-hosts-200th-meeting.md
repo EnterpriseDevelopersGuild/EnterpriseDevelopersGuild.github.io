@@ -8,6 +8,9 @@ tags:
   - "Logical Advantage"
 header:
   image: /wp-content/uploads/2017/01/guild200_01.jpg
+  image_width: 2048
+  image_height: 1304
+  image_copies: [800, 1200]
 ---
 
 > Editor’s Note: This article was originally written and published by Logical Advantage.
@@ -24,7 +27,7 @@ Keep reading to hear from Vice President Syl Walker herself and to learn more ab
 
 ---
 
-![guild200\_02-768x576]({{ "/wp-content/uploads/2017/01/guild200_02-768x576.jpg" | relative_url }})
+![guild200\_02-768x576]({{ "/wp-content/uploads/2017/01/guild200_02-768x576.jpg" | relative_url }}){: width="768" height="576"}
 
 **LA: What is your role in the Enterprise Guild, and how did you first get involved?**
 
@@ -42,7 +45,7 @@ Keep reading to hear from Vice President Syl Walker herself and to learn more ab
 
 **SW:** Bill Jones wanted to provide a means for independent consultants to keep current with technology; his–and our–vision is a group that provides peer training. Most of our presenters are local people who have found a technology that they’re passionate about and want to share with other developers.
 
-![guild200\_03-768x576]({{ "/wp-content/uploads/2017/01/guild200_03-768x576.jpg" | relative_url }})
+![guild200\_03-768x576]({{ "/wp-content/uploads/2017/01/guild200_03-768x576.jpg" | relative_url }}){: width="768" height="576"}
 
 **LA: What has been your favorite memory with this group?**
 

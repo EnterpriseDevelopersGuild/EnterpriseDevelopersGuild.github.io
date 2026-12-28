@@ -7,6 +7,8 @@ tags:
   - "Carolina Code Camp"
 header:
   image: /wp-content/uploads/2013/06/carolinacodecamp.jpg
+  image_width: 346
+  image_height: 152
 ---
 
 For the past 15 years, the Enterprise Developers Guild has brought developers from around the Carolinas together for one specific purpose: to fuel the passion of technology. Through monthly meetings and annual conferences, such as Carolina Code Camp, the Guild has been able to provide their members with vital insight to upcoming technologies. Additionally, the group’s efforts have created an enduring community of developers whose involvement is motivated solely by their love for the industry.
