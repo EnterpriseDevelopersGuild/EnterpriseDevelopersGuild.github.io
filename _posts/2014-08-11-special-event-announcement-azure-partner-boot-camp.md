@@ -37,8 +37,8 @@ If you ever considered Microsoft Azure before, this is your chance to jump start
 
 ### Event Sponsors
 
-[![Microsoft Corporation]({{ "/wp-content/uploads/2014/08/microsoft-corporation.jpg" | relative_url }})](http://www.microsoft.com/)\\
-![Aditi Technologies]({{ "/wp-content/uploads/2014/08/aditi-technologies.png" | relative_url }})\\
-[![RDA Corporation]({{ "/wp-content/uploads/2014/08/rda-corporation.png" | relative_url }})](http://www.rdacorp.com/)
+[![Microsoft Corporation]({{ "/wp-content/uploads/2014/08/microsoft-corporation.jpg" | relative_url }}){: width="250" height="54"}](http://www.microsoft.com/)\\
+![Aditi Technologies]({{ "/wp-content/uploads/2014/08/aditi-technologies.png" | relative_url }}){: width="219" height="36"}\\
+[![RDA Corporation]({{ "/wp-content/uploads/2014/08/rda-corporation.png" | relative_url }}){: width="225" height="107"}](http://www.rdacorp.com/)
 
 To learn more and to register, please visit the event website at cltazurebootcamp.eventday.com.

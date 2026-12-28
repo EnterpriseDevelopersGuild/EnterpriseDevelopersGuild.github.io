@@ -10,7 +10,7 @@ tags:
   - "IT-oLogy"
 ---
 
-![Blend Conference]({{ "/wp-content/uploads/2014/09/blendconf.png" | relative_url }})
+![Blend Conference]({{ "/wp-content/uploads/2014/09/blendconf.png" | relative_url }}){: width="800" height="188"}
 
 Join us for Blend Conference in Charlotte, NC on September 11-13. Blend Conference is a 3-day generalist conference with a diverse speaker lineup and a no-device policy. We’ll feature 60+ speakers covering topics in 8 workshops, 4 keynotes, and 48 sessions. The emphasis is on diversity and personal connections with industry leaders. One such industry leader is [Scott Hanselman](http://www.hanselman.com/). On Friday, Scott will be presenting one of the conference keynotes and one session. There’s a lot to choose from whether you’re interested in user experience, design, front-end and/or back-end development.
 
@@ -50,7 +50,7 @@ Overall it’s going to be a blast and we hope to see you there. If you need mor
 
 ---
 
-![IT-oLogy]({{ "/wp-content/uploads/2014/09/it-ology.jpg" | relative_url }})![Cyber Saturday]({{ "/wp-content/uploads/2014/09/cybersaturday.jpg" | relative_url }})
+![IT-oLogy]({{ "/wp-content/uploads/2014/09/it-ology.jpg" | relative_url }}){: width="383" height="126"}![Cyber Saturday]({{ "/wp-content/uploads/2014/09/cybersaturday.jpg" | relative_url }}){: width="295" height="162"}
 
 Calling all Middle and High School students to attend Cyber Saturday on September 13th! We have a cool hands-on session planned for you. IT-oLogy is also leveraging some of the Blend Conference ‘best of the best’ tech talent. Middle School students will hear from guest speaker [Scott Hanselman](http://www.hanselman.com/). And our College Panel will let High School students hear about college from the people who know it best.
 

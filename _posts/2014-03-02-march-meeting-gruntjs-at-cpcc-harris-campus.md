@@ -24,7 +24,7 @@ Charlotte, NC 28208
 
 Access to the *Harris I Auditorium* is through the main entrance for the building on the right.
 
-[![CPCC Harris Campus]({{ "/wp-content/uploads/2014/03/harris-campus-map.jpg" | relative_url }})](http://blogs.cpcc.edu/cpcctoday/files/2012/07/harris-campus-map2.jpg)
+[![CPCC Harris Campus]({{ "/wp-content/uploads/2014/03/harris-campus-map.jpg" | relative_url }}){: width="300" height="243"}](http://blogs.cpcc.edu/cpcctoday/files/2012/07/harris-campus-map2.jpg)
 
 The meeting presenter is **Derik Whittaker**.
 

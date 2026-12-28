@@ -8,7 +8,7 @@ tags:
   - "Logical Advantage"
 ---
 
-[![Future Path Technology Scholarship]({{ "/wp-content/uploads/2015/02/future-path-technology-scholarship.jpg" | relative_url }})]({{ "/wp-content/uploads/2015/02/future-path-technology-scholarship.jpg" | relative_url }})
+[![Future Path Technology Scholarship]({{ "/wp-content/uploads/2015/02/future-path-technology-scholarship.jpg" | relative_url }}){: width="600" height="399"}]({{ "/wp-content/uploads/2015/02/future-path-technology-scholarship.jpg" | relative_url }})
 
 Logical Advantage, a Premier Sponsor of the Enterprise Developers Guild, has established the annual Future Path Technology Scholarship. The $3,000 scholarship will be awarded to a Mecklenburg County high school senior who has been accepted to a North Carolina college or university to study computer science or a related technology degree. The intent of the scholarship is to recognize a local student who has demonstrated a passion for technology.
 

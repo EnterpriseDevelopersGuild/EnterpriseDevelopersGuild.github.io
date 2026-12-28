@@ -21,7 +21,12 @@
   }
 }
 
-.site-logo img { max-height: 3rem; }
+.site-logo img { // sized up front so the page doesn't move when the logo loads
+  width: calc(3rem * 413 / 100);
+  height: auto;
+  max-height: none;
+  aspect-ratio: 413 / 100;
+}
 .masthead .site-title { display: none; } // the logo already says it
 .layout--landing .site-logo { visibility: hidden; } // shown large in the hero
 
@@ -46,9 +51,8 @@
 
   .page__hero-image {
     display: block;
-    width: auto;
-    max-width: 100%;
-    max-height: 32rem;
+    // at most 32rem tall, sized before the photo loads
+    width: min(100%, var(--width) * 1px, 32rem * var(--width) / var(--height));
     margin-inline: auto;
   }
 
