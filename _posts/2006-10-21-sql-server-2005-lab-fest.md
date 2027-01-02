@@ -27,4 +27,6 @@ We had five labs and four sessions. Each lab session was an hour and thirty minu
 
 In addition to the labs, we collected canned food donations for the Salvation Army. Thank you for helping to support this noble cause and showing your Community spirit!
 
+See the [schedule and labs](https://codecamp.developersguild.org/2006-fall/) on the Code Camp site.
+
 *Restored from the [Internet Archive](https://web.archive.org/web/20080104130728/http://www.developersguild.org:80/Default.aspx?alias=www.developersguild.org/labfest/sql2005). Registration details, contact information, and old links were left out.*

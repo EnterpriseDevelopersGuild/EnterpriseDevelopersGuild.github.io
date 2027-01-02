@@ -16,4 +16,6 @@ The Charlotte Code Camp 2005 will be held on Saturday, April 30th. What is Code 
 
 We're working with Microsoft to bring Code Camp to Charlotte! A full Saturday of "primo" tech presentations covered up with code, code, and more code.
 
+See the [schedule, talks and speakers](https://codecamp.developersguild.org/2005/) on the Code Camp site.
+
 *Restored from the [Internet Archive](https://web.archive.org/web/20080104130708/http://www.developersguild.org:80/Default.aspx?alias=www.developersguild.org/codecamp/2005). Registration details, contact information, and old links were left out.*

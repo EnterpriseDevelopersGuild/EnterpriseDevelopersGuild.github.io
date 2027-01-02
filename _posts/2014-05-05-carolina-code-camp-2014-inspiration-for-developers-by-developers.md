@@ -9,3 +9,5 @@ tags:
 ---
 
 When it comes to technology, to say change is constant would be an understatement. Change is ever-present. With what seems to be a mass migration to the cloud, paired with the rampant enthusiasm for the Internet of Things (IoT) movement, keeping up the relentless pace of advanced technology seems nearly impossible. But impossible means little to those who carry a deep-rooted passion for field, those like the Enterprise Developers Guild. Read more…
+
+See the [schedule, talks and speakers](https://codecamp.developersguild.org/2014/) on the Code Camp site.

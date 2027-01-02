@@ -18,4 +18,6 @@ Our goal is to get attendees acquainted with Visual Studio 2005 and introduced t
 
 We are already in a dialogue with Will Sweeny, Microsoft SQL Server technology specialist, to host another Lab Fest late 2nd quarter. We hope to offer Lab Fests on a regular basis and at many levels, 100-300, and address different areas of development and projects such as SQL Server, reporting, N-tier development, web parts, etc.
 
+See the [schedule](https://codecamp.developersguild.org/2006-spring/) on the Code Camp site.
+
 *Restored from the [Internet Archive](https://web.archive.org/web/20060813145450/http://www.developersguild.org:80/Default.aspx?alias=www.developersguild.org/labfest/vs2005). Registration details, contact information, and old links were left out.*

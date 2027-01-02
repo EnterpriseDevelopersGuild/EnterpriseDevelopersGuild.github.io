@@ -29,4 +29,6 @@ Join us Saturday, October 20th, at 8:30 AM in the Information Technology Buildin
 
 If you've never been to a Code Camp, you are in for a real treat. Microsoft, CPCC, ACM and the Enterprise Developers Guild combine with numerous local sponsors to put on an outstanding day of code and friendship. We look forward to seeing you at the event!
 
+See the [schedule, talks and speakers](https://codecamp.developersguild.org/2007-fall/) on the Code Camp site.
+
 *Restored from the [Internet Archive](https://web.archive.org/web/20071012025453/http://developersguild.org:80/Default.aspx?alias=www.developersguild.org/codecamp/2007/fall). Registration details, contact information, and old links were left out.*

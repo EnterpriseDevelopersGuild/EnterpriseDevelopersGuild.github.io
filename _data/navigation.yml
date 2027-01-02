@@ -3,3 +3,5 @@ main:
     url: /
   - title: "Archive"
     url: /archive/
+  - title: "Code Camp"
+    url: https://codecamp.developersguild.org
