@@ -7,7 +7,7 @@
 
 The archive of the Enterprise Developers Guild, a volunteer user group for Microsoft-centric developers in Charlotte, North Carolina. The Guild met from 1998 to 2020 and closed in 2023.
 
-Built with [Jekyll](https://jekyllrb.com) and the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme, and hosted on GitHub Pages.
+Built with [Jekyll](https://jekyllrb.com) and the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme, and hosted on GitHub Pages. [Carolina Code Camp](https://github.com/EnterpriseDevelopersGuild/CodeCamp) and [Spark Conference](https://github.com/EnterpriseDevelopersGuild/SparkConf) have their own repositories.
 
 ## Run it locally
 
