@@ -27,7 +27,14 @@
   max-height: none;
   aspect-ratio: 413 / 100;
 }
-.masthead .site-title { display: none; } // the logo already says it
+.masthead .site-title { // the logo already says it; the menu script measures this, even with display: none
+  visibility: hidden;
+  width: 0;
+  height: 0;
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
 .layout--landing .site-logo { visibility: hidden; } // shown large in the hero
 
 .page__footer {
