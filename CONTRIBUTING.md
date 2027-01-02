@@ -9,7 +9,7 @@ You don't need to know Git or write code. Opening an issue is enough.
 - **Missing descriptions.** Many early meetings have only a title and a speaker. A sentence or two about what was covered is a real improvement.
 - **Missing or misspelled names** of speakers and sponsors.
 - **Wrong dates or titles.**
-- **Slides or recordings** from a meeting or a Carolina Code Camp.
+- **Slides, recordings, or photos** from a meeting or a Carolina Code Camp.
 - **Meetings we don't have at all.** The [Archive](https://developersguild.org/archive/) lists every post by year.
 
 Not sure of a detail? Send it anyway and say so. "I think this was the spring of 2001" is useful.
@@ -24,9 +24,9 @@ Not sure of a detail? Send it anyway and say so. "I think this was the spring of
 
 You need a free GitHub account. Issues are public, so please leave out phone numbers, email addresses, and other private details, yours or anyone else's.
 
-## Share slides or a recording
+## Share slides, photos, or a recording
 
-- **Slides:** attach them to an issue.
+- **Slides and photos:** attach them to an issue. Please don't send photos that show children's faces.
 - **Recordings:** don't upload the video. Tell us what you have, or link to it if it's already online.
 
 Please share only what you made or have permission to share, and tell us who to credit. See [Rights](README.md#rights) for how material in the archive is treated.
