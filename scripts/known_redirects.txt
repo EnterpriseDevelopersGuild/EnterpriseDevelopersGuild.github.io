@@ -12,8 +12,10 @@ blogs.cpcc.edu               bpb-us-e1.wpmucdn.com
 # Link shorteners
 bit.ly                       github.com
 tinyurl.com                  github.com
+youtu.be                     youtube.com
 
 # Companies that merged or changed their name
+apress.com                   link.springer.com     # parent company
 careers.lendingtree.com      lendingtree.com
 code-magazine.com            codemag.com
 rdacorp.com                  rdadigital.com
