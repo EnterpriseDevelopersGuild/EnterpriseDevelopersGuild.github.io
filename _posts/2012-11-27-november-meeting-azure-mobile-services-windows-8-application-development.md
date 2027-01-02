@@ -13,10 +13,14 @@ meeting:
   sponsor: "Signature Consultants"
 ---
 
-The topic for the November 27, 2012, meeting was **Azure Mobile Services & Windows 8 Application Development**.
+Join us Tuesday, November 27, at 6:00 PM in the Mt. Kilimanjaro/Mt. Everest rooms of the Charlotte Microsoft Campus for a talk about Windows Azure Mobile Services, to build out Windows 8 and iOS applications using the cloud, with a focus on the Windows 8 development side.
 
-The meeting presenter was **Brian Hitney**.
+The meeting presenter is **Brian Hitney**.
 
-The meeting sponsor was **Signature Consultants**.
+Brian Hitney is a Developer Evangelist with Microsoft.
 
-*Restored from the [Internet Archive](https://web.archive.org/web/20130521225241/http://developersguild.org/). No description of this meeting has been found.*
+The meeting is sponsored by **Signature Consultants**.
+
+Signature Consultants was established in 1996 with a singular focus: Provide our clients and consultants with superior staffing solutions. Whether your staffing need revolves around information technology or finance and accounting, Signature is the company for you. Signature's clients can expect to receive staffing solutions founded on quality, service and results.
+
+*Restored from the Guild's website backup and the [Internet Archive](https://web.archive.org/web/20130521225241/http://developersguild.org/). Registration details, contact information, and old links were left out.*

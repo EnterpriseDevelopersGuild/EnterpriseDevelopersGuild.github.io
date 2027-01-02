@@ -1,12 +1,22 @@
 ---
-title: "November Meeting: Grand Finale for 2003"
+title: "November Meeting: Microsoft SharePoint"
 date: 2003-11-11 18:00:00 -0500
 categories:
   - "Meetings"
+tags:
+  - "Dave Herndon"
+  - "Quick Solutions"
 meeting:
   date: "2003-11-11"
+  speakers:
+    - "Dave Herndon"
+  sponsor: "Quick Solutions"
 ---
 
-Will it be a **SharePoint** extravaganza? Or will we look at exciting new ways to get **reports** out of .NET? Check back closer to the meeting. Your friendly neighborhood Program Committee is working hard to end the year with a bang.
+Join us Tuesday, November 11, at 6 PM on the Microsoft campus for Dave Herndon of Microsoft to give us a closer look at Microsoft SharePoint. SharePoint is white hot and we've got an expert to tell us all about it. Dave will show us SharePoint, what Web Parts are and much more!
 
-*Restored from the [Internet Archive](https://web.archive.org/web/20031011083022/http://www.developersguild.org:80/DesktopDefault.aspx?tabid=29&Event=53). Registration details, contact information, and old links were left out. The topic had not been chosen when this page was saved.*
+Since it's our last meeting of the year, we're cleaning out the goodie closet -- including an Enterprise Edition of Visual Studio.NET 2003. You have to be there to win!
+
+The meeting is sponsored by our friends at **Quick Solutions**.
+
+*Restored from the Guild's website backup and the [Internet Archive](https://web.archive.org/web/20031011083022/http://www.developersguild.org:80/DesktopDefault.aspx?tabid=29&Event=53). Registration details, contact information, and old links were left out.*
