@@ -10,6 +10,8 @@ tags:
 
 ![Spark Conference]({{ "/wp-content/uploads/2015/04/sparkc_logo_02.png" | relative_url }}){: width="3300" height="2550"}
 
+See the [schedule, sessions and speakers](https://sparkconf.developersguild.org/schedule/) on the Spark Conference site.
+
 ### Call for Participation Ends April 12
 
 There are just a few days left to share your spark with the community. The session submission window will be closing this Sunday night. If you have already submitted your sessions, rest assured the organizers are processing them and will begin voting on them soon. If you haven’t, block part of your day off to give yourself time to submit your sessions.

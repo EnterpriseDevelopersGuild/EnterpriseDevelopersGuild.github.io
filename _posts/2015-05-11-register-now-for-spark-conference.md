@@ -9,6 +9,8 @@ tags:
 
 ![Spark Conference]({{ "/wp-content/uploads/2015/04/sparkc_logo_02.png" | relative_url }}){: width="3300" height="2550"}
 
+See the [schedule, sessions and speakers](https://sparkconf.developersguild.org/schedule/) on the Spark Conference site.
+
 ### Register Now for Spark Conference
 
 Join us for the 2015 Spark Conference on Saturday, June 6, at the UNC Charlotte Center City campus in uptown Charlotte, NC. Connect with up to 600 members of the regional developer community. Thoughts will be sparked. Questions will be answered. And fun will be had. To learn more about this premier, must-attend event for technology enthusiasts in the South Atlantic region, please visit www.sparkconf.org.

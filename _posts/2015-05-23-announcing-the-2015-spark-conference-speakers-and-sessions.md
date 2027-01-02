@@ -9,6 +9,8 @@ tags:
 
 ![Spark Conference]({{ "/wp-content/uploads/2015/04/sparkc_logo_02.png" | relative_url }}){: width="3300" height="2550"}
 
+See the [schedule, sessions and speakers](https://sparkconf.developersguild.org/schedule/) on the Spark Conference site.
+
 ### Announcing the 2015 Spark Conference Speakers and Sessions!
 
 Perhaps some of you have been holding out on getting your tickets until you have an opportunity to review the final list of sessions. Well, it’s time to stop procrastinating! Block part of your holiday weekend off to give yourself time to check out all the speakers who will be presenting next month.
