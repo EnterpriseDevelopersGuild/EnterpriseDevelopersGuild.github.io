@@ -19,7 +19,7 @@ The meeting presenter is **Karl Shifflett**.
 
 Since 1989 Karl has architected and developed desktop, web, and mobile software for: retail, warehousing, manufacturing, small-medium city governments and water authorities, Tax Assessment, and DIY projects. He worked at Microsoft as a Program Manager on the WPF and Silverlight Designer Team for Visual Studio 2010, as a Program Manager for the patterns & practices team on Prism and Web Guidance projects.
 
-His passions are Cross-platform development, Aurelia, Nodejs, ES6, Electron, WPF, ASP.NET, AngularJS, Cordova, IoT, Ionic, Firebase, creating Visual Studio tools, software architecture, designing frameworks, and mentoring. You can follow him on Twitter at[@kdawg02](https://twitter.com/kdawg02).
+His passions are Cross-platform development, Aurelia, Nodejs, ES6, Electron, WPF, ASP.NET, AngularJS, Cordova, IoT, Ionic, Firebase, creating Visual Studio tools, software architecture, designing frameworks, and mentoring.
 
 The meeting is sponsored by **Logical Advantage**.
 
