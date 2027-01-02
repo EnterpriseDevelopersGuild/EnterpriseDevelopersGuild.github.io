@@ -30,6 +30,6 @@ Do you have a recruiting firm that pays your power bill? How about your phone bi
 
 Learn more at [www.gravityitresources.com](http://www.gravityitresources.com/).
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/260406279/) so we know how much food to order.
+Please RSVP so we know how much food to order.
 
 **Downloads:** [Slides](https://abvaden.github.io/pwa-talk-2019/)

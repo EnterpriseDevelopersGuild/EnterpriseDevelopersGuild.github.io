@@ -25,4 +25,4 @@ Shayne Boyer works for Microsoft as a Principal Cloud Developer Advocate creatin
 
 The meeting sponsor is **Microsoft**.
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/272706425/).
+Please RSVP.

@@ -21,4 +21,4 @@ Carl Franklin is Executive Vice President of App vNext; a software development f
 
 The meeting sponsor is **DevExpress**.
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/267750752/) so we know how much food to order.
+Please RSVP so we know how much food to order.

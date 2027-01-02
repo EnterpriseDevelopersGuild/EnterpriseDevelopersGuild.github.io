@@ -20,6 +20,6 @@ The meeting presenter is **Paula Paul**.
 
 Paula was one of the first 1000 people to earn an MCSD certification in C# during her early consulting days in Boston. She’s been kicking around Charlotte for a few years since joining Microsoft Consulting Services as an ‘App Dev’ consultant in 2001 to work with enterprise customers on .NET adoption. Paula has donned many hats and toolchains since then. When she’s not home with programmer and husband Bob and their two boys, Paula consults and teaches a Ruby on Rails immersion course for Tech Talent South.
 
-Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/219602876/) so we know how much food to order.
+Please RSVP so we know how much food to order.
 
 **Downloads:** [Slides](http://prezi.com/pvapw9zqqkpg/) and [Code](https://github.com/PaulaPaul/RailsU)

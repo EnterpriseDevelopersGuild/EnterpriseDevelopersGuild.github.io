@@ -30,6 +30,6 @@ Working with LendingTree offers you a chance to work with top Software Engineers
 
 No dress code. No clock to punch. No limit on PTO. We hire people with incredible work ethics and let them do their thing. It is our culture for each team member to challenge the status quo, express their opinions, and to stand up, ask for the ball and run with it to meet our aggressive goals and GET STUFF DONE. Learn more and apply today at [careers.lendingtree.com](http://careers.lendingtree.com/).
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/236625696/) so we know how much food to order.
+Please RSVP so we know how much food to order.
 
 **Downloads:** [Slides]({{ "/wp-content/uploads/2017/06/test-and-attack.pdf" | relative_url }})

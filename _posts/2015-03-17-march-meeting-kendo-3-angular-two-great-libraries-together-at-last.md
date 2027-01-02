@@ -30,4 +30,4 @@ The meeting is sponsored by **Signature Consultants**.
 
 Signature Consultants was established in 1997 with a singular focus: Provide our clients and consultants with superior staffing solutions. At Signature Consultants, it’s not just about the bottom line; it’s about the people. We focus on the relationships we have with our clients, consultants and candidates. Our motto, “Getting IT Right,” is reflected in every aspect of our company – it guides our decisions and actions and ensures that our consultants and clients always come first. Learn more at [www.sigconsult.com](http://www.sigconsult.com/).
 
-Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/219602901/) so we know how much food to order.
+Please RSVP so we know how much food to order.

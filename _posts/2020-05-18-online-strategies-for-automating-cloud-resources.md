@@ -37,4 +37,4 @@ The meeting sponsor is **Insight Digital Innovation**.
 Insight DI is a services firm specializing in Cloud Enablement, Data & AI, Intelligent Apps, IoT & Smart Edge, DevOps, Digital Strategy, and Transformational Services, providing services for companies globally.\\
 Learn more at [https://www.insight.com/en\_US/what-we-do/digital-innovation.html](https://www.insight.com/en_US/what-we-do/digital-innovation.html)
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/270769138/).
+Please RSVP.

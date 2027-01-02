@@ -25,4 +25,4 @@ The meeting is sponsored by **Cardinal Solutions**.
 
 Cardinal Solutions is an IT consulting firm that provides custom solutions, strategic guidance, and client training. Cardinal’s Application Development practice has expertise building high quality and innovative applications that can run on any platform and device.
 
-Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/227764104/) so we know how much food to order.
+Please RSVP so we know how much food to order.

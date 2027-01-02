@@ -23,4 +23,4 @@ The meeting is sponsored by **AvidXchange**.
 
 AvidXchange’s software-as-a-service solution has automated the invoice and payment process for more than 4,500 clients throughout North America, spanning industries that include Real Estate, Financial Services, Energy and Construction. AvidXchange has been recognized as one of the 50 fastest-growing private companies in the Charlotte area for four consecutive years, one of the Best Places to Work in Charlotte for six consecutive years, and among Deloitte’s Fast 500 in 2015. In the midst of record growth, AvidXchange has remained true to its most valued competitive advantage—its people. Learn more at [www.avidxchange.com](http://www.avidxchange.com/).
 
-Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/227764416/) so we know how much food to order.
+Please RSVP so we know how much food to order.

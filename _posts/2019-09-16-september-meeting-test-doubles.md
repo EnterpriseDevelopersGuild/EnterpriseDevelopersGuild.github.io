@@ -29,4 +29,4 @@ Gravity IT Resources is a talent-centric, referral-driven, and culture focused I
 
 Our programs and methodology are designed to meet the needs of both IT talent and the discriminating clients that need IT talent to deliver business results. Our talent-centric, referral-driven and culture-focused approach offers “a better way forward” for consultants, clients, and the entire IT ecosystem. Learn more at [http://www.gravityitresources.com](http://www.gravityitresources.com).
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/260406731/) so we know how much food to order.
+Please RSVP so we know how much food to order.

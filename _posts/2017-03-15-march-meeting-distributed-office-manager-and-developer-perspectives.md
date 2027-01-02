@@ -33,4 +33,4 @@ At the forefront of Talent Workforce Solutions, AccruePartners is your source fo
 
 Powered with insightful market intelligence and an unrivaled depth of expertise, we are positioned to provide clients, candidates, and consultants with actionable results. AccruePartners demands an unparalleled quality of service and recruiting expertise that results in a precise match for client companies and a shortened learning curve for candidates. Whether you have a local need or your search requires a national reach, our team of seasoned recruiters consistently delivers a match for every search.
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/236624748/) so we know how much food to order.
+Please RSVP so we know how much food to order.

@@ -29,4 +29,4 @@ Other special guests will pop in briefly during the meeting. You will have to jo
 
 The meeting sponsor is **Microsoft**.
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/271381413/).
+Please RSVP.

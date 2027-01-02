@@ -30,4 +30,4 @@ The meeting sponsor is **Logical Advantage**.
 
 At Logical Advantage, we offer a suite of customized services to help your organization realize IT success. With our proven methodologies, keen understanding of business operations and an unyielding commitment to quality, we bridge the gap between resources and results. Learn more at www.logicaladvantage.com.
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/248241568/) so we know how much food to order.
+Please RSVP so we know how much food to order.
