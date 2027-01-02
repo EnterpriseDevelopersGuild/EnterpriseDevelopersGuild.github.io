@@ -27,7 +27,7 @@ More specifically, we will dig into these elements of the journey:
 
 The meeting presenter is **Aaron Rowan**.
 
-Aaron has been writing code and involved in tech since he was working on his Tandy TRS-80 Color Computer 2. Early in his career, he worked with energy usage monitoring and data collection for manufacturing. Today, he is collecting and analyzing data from commercial aircraft for preventive maintenance. ([https://utcaerospacesystems.com/aftermarket-services/flightsense/](https://utcaerospacesystems.com/aftermarket-services/flightsense/))
+Aaron has been writing code and involved in tech since he was working on his Tandy TRS-80 Color Computer 2. Early in his career, he worked with energy usage monitoring and data collection for manufacturing. Today, he is collecting and analyzing data from commercial aircraft for preventive maintenance.
 
 He lives in Huntersville with his Wife and 4-year-old daughter. For an interesting conversation, you should ask him about mentoring the FIRST Robotics State Title Winning team.
 
