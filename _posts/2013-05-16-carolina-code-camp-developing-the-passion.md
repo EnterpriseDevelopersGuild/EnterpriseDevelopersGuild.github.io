@@ -16,3 +16,5 @@ For the past 15 years, the Enterprise Developers Guild has brought developers fr
 On Saturday, May 4th 2013, the Guild kicked off their 13th annual Code Camp with an astonishing 365 local techies. Held at the CPCC Levine Campus, attendees took their pick of sixty sessions ranging from classroom style lectures to hands on labs in which they built complex machines. Read more…
 
 You can also relive Carolina Code Camp 2013 again or see what you missed in this recap video produced by Logical Advantage!
+
+See the [schedule, talks and speakers](https://codecamp.developersguild.org/2013/) on the Code Camp site.

@@ -20,4 +20,6 @@ Because you’ll return to the office with cutting-edge insights and expertise t
 
 The Code Camp was held at the CPCC Levine Campus in Matthews, NC, from 8:00 AM to 5:00 PM.
 
+See the [schedule, talks and speakers](https://codecamp.developersguild.org/2010/) on the Code Camp site.
+
 *Restored from the [Internet Archive](https://web.archive.org/web/20100414005659/http://codecamp.developersguild.org:80/). Registration details, contact information, and old links were left out.*

@@ -17,4 +17,6 @@ Sessions will range from presentations, to hands on labs, to informal "chalk tal
 
 The Code Camp was held at the CPCC Levine Campus in Matthews, NC, from 8:00 AM to 5:00 PM.
 
+See the [schedule, talks and speakers](https://codecamp.developersguild.org/2009-fall/) on the Code Camp site.
+
 *Restored from the [Internet Archive](https://web.archive.org/web/20091002223003/http://codecamp.developersguild.org:80/). Registration details, contact information, and old links were left out.*

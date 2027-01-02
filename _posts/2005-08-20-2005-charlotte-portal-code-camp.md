@@ -21,4 +21,6 @@ The 2005 Charlotte Portal Code Camp will be held on Saturday, August 20th. We're
 
 We're pleased to announce Ted Pattison and David Leininger as our presenters.
 
+See the [schedule, talks and speakers](https://codecamp.developersguild.org/2005-portal/) on the Code Camp site.
+
 *Restored from the [Internet Archive](https://web.archive.org/web/20080104130723/http://www.developersguild.org:80/Default.aspx?alias=www.developersguild.org/codecamp/portal2005). Registration details, contact information, and old links were left out.*

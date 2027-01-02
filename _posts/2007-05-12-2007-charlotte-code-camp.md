@@ -16,4 +16,6 @@ Two .NET University lab tracks, an XNA Game Development track and a rich Present
 
 We had originally planned to provide sandwiches for lunch and ask you to pay for them. Fortunately a sponsor stepped forward and offered to buy pizza. Since we're all programmers, we knew you would approve of the menu change, especially since it is now "priceless".
 
+See the [schedule, talks and speakers](https://codecamp.developersguild.org/2007-spring/) on the Code Camp site.
+
 *Restored from the [Internet Archive](https://web.archive.org/web/20080104130718/http://www.developersguild.org:80/Default.aspx?alias=www.developersguild.org/codecamp/2007/spring). Registration details, contact information, and old links were left out.*

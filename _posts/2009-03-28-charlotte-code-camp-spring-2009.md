@@ -25,4 +25,6 @@ Developing successful applications--be it the next big game, a really cool DNN m
 
 A key topic for this event is the Business Track for **software distribution and payment**. We are looking for "iPhone App Store" types of arrangements where "we develop, you sell and pay us something". We want to align ourselves with professional distribution organizations such as Snowcovered, DNN, MobiHand, Handango, the iPhone App Store, the brand new Blackberry Application Center, and the XNA community so we can focus on software development.
 
+See the [schedule, talks and speakers](https://codecamp.developersguild.org/2009-spring/) on the Code Camp site.
+
 *Restored from the [Internet Archive](https://web.archive.org/web/20090309130247/http://www.developersguild.org:80/Default.aspx?alias=www.developersguild.org/codecamp/2009/spring). Registration details, contact information, and old links were left out.*
