@@ -7,3 +7,10 @@ updates:
     groups: # one pull request a month instead of one per action
       actions:
         patterns: ["*"]
+  - package-ecosystem: bundler
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      gems:
+        patterns: ["*"]
