@@ -21,4 +21,4 @@ The meeting presenter is **Jamie Phillips**.
 
 Jamie is a Senior Cloud Engineer and works remotely from East Tennessee. He has been programming professionally since 2007 after discovering software development in graduate school. His Geology degree has given him an appreciation for large systems and processes, which has created a keen interest in Solutions Architecture, DevOps, and the Cloud. During the day, he works on Windows, but at night he is all about Linux.
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/274377726/).
+Please RSVP.

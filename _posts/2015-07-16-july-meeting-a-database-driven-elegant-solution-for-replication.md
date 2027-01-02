@@ -30,6 +30,6 @@ The meeting is sponsored by **Logical Advantage**.
 
 Our mission is to partner with our clients to provide strategies and solutions that maximize the ROI of Enterprise Asset Intelligence and Human Capital Development. Learn more at www.logicaladvantage.com.
 
-Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/219602717/) so we know how much food to order.
+Please RSVP so we know how much food to order.
 
 **Downloads:** [Slides and Code](https://1drv.ms/u/s!Ajo4Z_qjqz9Bhx1TcwLLisGfq0dG)

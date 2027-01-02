@@ -23,4 +23,4 @@ The meeting is sponsored by **CapTech**.
 
 CapTech is an award-winning national IT management consulting firm that bridges the gap between business and technology. We deliver Transformation, Customer Engagement, Data & Analytics and Custom IT solutions for America’s leading Fortune 500 companies and government agencies. Our collaborative approach helps organizations grow their business, engage with customers and turn information into powerful data assets. It’s one of the reasons we were on the Inc. 500/5000 list for 9 years. Our clients tell us it’s because others talk, but CapTech listens. You can learn more at [www.captechconsulting.com](http://www.captechconsulting.com/).
 
-Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/227764404/) so we know how much food to order.
+Please RSVP so we know how much food to order.

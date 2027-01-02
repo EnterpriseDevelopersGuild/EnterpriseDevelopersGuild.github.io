@@ -31,4 +31,4 @@ As a member of the TEKsystems Microsoft Technologies Practice you will have acce
 
 People are at the heart of every successful business initiative. At TEKsystems, we understand people. Every year we deploy over 80,000 IT professionals at 6,000 client sites across North America, Europe and Asia. Our deep insights into IT human capital management enable us to help our clients achieve their business goals – while optimizing their IT workforce strategies. We provide IT staffing solutions, IT talent management expertise and IT services to help our clients plan, build and run their critical business initiatives. Through our range of quality-focused delivery models, we meet our clients where they are, and take them where they want to go, the way they want to get there. Learn more at [www.teksystems.com](http://www.teksystems.com/).
 
-Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/227764429/) so we know how much food to order.
+Please RSVP so we know how much food to order.

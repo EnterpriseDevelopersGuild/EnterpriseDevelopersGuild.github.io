@@ -20,6 +20,6 @@ The meeting presenter is **Gaines Kergosien**.
 
 Gaines Kergosien leads Corporate Systems Development for AllianceBernstein and is founder and CIO for Music City Tech, an educational non-profit responsible for organizing the Music City Code, Music City Agile, and Music City Data conferences in Nashville, TN. With over 20 years of experience in software development, Gaines is a three-time recipient of the Microsoft MVP award and served as a board member for Technology Leaders of Nashville and the Nashville Technology Council.
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/274189322/).
+Please RSVP.
 
 **Downloads:** [Slides](https://speakerdeck.com/gaines/succeeding-with-adhd)

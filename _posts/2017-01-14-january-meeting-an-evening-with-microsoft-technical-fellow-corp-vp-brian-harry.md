@@ -18,4 +18,4 @@ Our very special guest speaker is **Brian Harry**.
 
 Brian Harry is the Corporate Vice President of Visual Studio Team Services. By day he works in Visual Studio Team Services, Team Foundation Server, and MSDN. On weekends, he works on a farm with cows, goats, pigs, ducks, chickens and more. You can read his blog at [blogs.msdn.com/bharry](https://blogs.msdn.microsoft.com/bharry/) and follow him on Twitter at [@bharry](https://twitter.com/bharry).
 
-Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/236624641/) so we know how much food to order.
+Please RSVP so we know how much food to order.

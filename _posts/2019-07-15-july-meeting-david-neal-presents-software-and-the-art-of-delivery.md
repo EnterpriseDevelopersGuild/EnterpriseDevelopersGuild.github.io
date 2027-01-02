@@ -32,6 +32,6 @@ Pratt & Miller is a product development company that through technology and inno
 
 Logical Advantage recently joined the Pratt & Miller family! Pratt & Miller specializes in custom engineered IoT devices and enterprise software including firmware, message brokers, cloud services, data acquisition, analytics, and visualization for IoT. Learn more at [http://www.prattmiller.com](http://www.prattmiller.com).
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/260406657/) so we know how much food to order.
+Please RSVP so we know how much food to order.
 
 **Downloads:** [Slides](http://tinyurl.com/fizzgood)

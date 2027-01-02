@@ -11,4 +11,4 @@ This is a great event where we all come together to celebrate the Charlotte tech
 
 The annual holiday gathering will immediately follow the community edition of [FusionConf](http://fusionconf.io).
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/244633842/).
+Please RSVP.

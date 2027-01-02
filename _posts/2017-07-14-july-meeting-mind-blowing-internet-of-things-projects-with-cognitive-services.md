@@ -23,4 +23,4 @@ The meeting sponsor is **Cardinal Solutions**.
 
 Cardinal Solutions is a national IT Solutions provider that delivers custom applications, strategic guidance, and training to help businesses work better, smarter, and easier. With over 450 employees across seven offices, we lead with our experience and expertise in digital solutions across mobile, web, analytics, and cloud. Collaboration with clients through an Agile process allows us to create the right solutions that users embrace and help advance businesses.
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/236625736/) so we know how much food to order.
+Please RSVP so we know how much food to order.

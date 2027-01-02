@@ -25,4 +25,4 @@ The meeting sponsor is **SentryOne**.
 
 SentryOne creates unmatched solutions that empower Microsoft data professionals to achieve breakthrough performance across physical, virtual, and cloud environments. SentryOne products give customers the capability and confidence to monitor their databases, diagnose performance issues, and optimize the entire SQL Server estate to provide real business value. The SentryOne team includes more than 140 employees located in Charlotte, NC, Jacksonville, FL, Salem, NH and Dublin, Ireland. Learn more at [www.sentryone.com](http://www.sentryone.com/).
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/250286201/) so we know how much food to order.
+Please RSVP so we know how much food to order.

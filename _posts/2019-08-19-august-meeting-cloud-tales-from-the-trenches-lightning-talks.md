@@ -45,4 +45,4 @@ Today, every business is a technology business. Insight Enterprises Inc. empower
 
 On August 1, 2018, Cardinal was acquired by Insight Enterprises, joining the Digital Innovation solution area. Our combined capabilities, deep expertise, and a shared passion for client relationships make us the partner to work closely with you to drive the results businesses are seeking. Discover more at [http://www.insight.com](http://www.insight.com).
 
-Please [RSVP](https://www.meetup.com/Enterprise-Developers-Guild/events/260406684/) so we know how much food to order.
+Please RSVP so we know how much food to order.

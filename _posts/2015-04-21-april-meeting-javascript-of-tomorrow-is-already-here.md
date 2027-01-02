@@ -28,4 +28,4 @@ TekPartners excels in the areas of Application Development, Data Warehousing, Da
 
 TekPartners is a full-service organization with the ability to offer consulting, staff augmentation, recruitment, human capital management and business intelligence solutions to our clients. We provide our clients with the ability to identify, screen, select and hire the best and most qualified talent available within today’s marketplace. TekPartners focuses in the areas of contract, staff augmentation, direct hire and contract-to-hire service offerings which allows our team to provide world-class service to our clients and candidates. Learn more at [www.tekpartners.com](http://www.tekpartners.com/).
 
-Please [RSVP](http://www.meetup.com/Enterprise-Developers-Guild/events/219602953/) so we know how much food to order.
+Please RSVP so we know how much food to order.
