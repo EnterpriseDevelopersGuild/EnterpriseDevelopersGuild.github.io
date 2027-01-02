@@ -4,9 +4,18 @@ date: 2017-08-12 13:14:09 -0400
 categories:
   - "Meetings"
 tags:
+  - "Eddie Bruce"
+  - "Elizabeth Austin"
+  - "John Fread"
+  - "Ron Horn"
   - "TEKsystems"
 meeting:
   date: "2017-08-22"
+  speakers:
+    - "John Fread"
+    - "Ron Horn"
+    - "Elizabeth Austin"
+    - "Eddie Bruce"
   sponsor: "TEKsystems"
 ---
 
