@@ -23,8 +23,6 @@ sentryone.com                solarwinds.com
 sigconsult.com               dexian.com
 sqlsentry.net                solarwinds.com
 tekpartners.com              inspyrsolutions.com
-utcaerospacesystems.com      collinsaerospace.com
-utcaerospacesystems.com      rtx.com               # parent company
 
 # Personal sites that moved
 helloworldfilm.com           twainfilms.com
