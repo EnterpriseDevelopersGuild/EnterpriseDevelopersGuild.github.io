@@ -20,4 +20,8 @@ What happened to code camp? In short, it grew! Due to an overwhelming attendance
 
 This year, Wilson, Syl Walker, the Guild’s Vice President, and UNC Charlotte’s College of Computing and Informatics, along with others, are introducing Spark Conference. This all new event will become the premier, must-attend event for technology enthusiasts in the South Atlantic region. But rest assured that our goal for Spark Conference is to not just match the rich success of Carolina Code Camp but to make it better than ever for our attendees, speakers, and sponsors.
 
-To learn more, please visit the event website at www.sparkconf.org.
+To learn more, please visit the event website at [sparkconf.developersguild.org](https://sparkconf.developersguild.org).
+
+See the [schedule, sessions and speakers](https://sparkconf.developersguild.org/schedule/) on the Spark Conference site.
+
+*The conference website has moved, so its address was updated in this post.*
