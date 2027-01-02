@@ -10,3 +10,5 @@ Meeting announcements, newsletters, and community news, from the first meeting i
 [Local Events]({{ "/category/local-events/" | relative_url }}),
 [Developer Community Newsletter]({{ "/category/developer-community-newsletter/" | relative_url }}),
 [Features]({{ "/category/features/" | relative_url }}).
+
+Were you there? [Help fill the gaps]({{ "/gaps/" | relative_url }}).
