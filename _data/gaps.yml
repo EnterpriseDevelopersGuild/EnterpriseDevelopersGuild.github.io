@@ -1,0 +1,11 @@
+# Months with no meeting on record, shown on /gaps/. Remove a line once its post is added.
+- when: "November 1999"
+  known: "The schedule only says “to be announced.”"
+- when: "January 2000"
+  known: "The XML talk planned for this month seems to have moved to February 8. Do you know why?"
+- when: "November 2000"
+  known: "The schedule only says “to be announced.”"
+- when: "January to August 2001"
+  known: "We found no schedule or announcement for these eight months."
+- when: "May 2005"
+  known: "We found nothing. The first Code Camp was on April 30."

@@ -1,0 +1,44 @@
+---
+layout: single
+title: "Help fill the gaps"
+excerpt: "Some early Enterprise Developers Guild meetings are missing from the archive. Do you remember them?"
+permalink: /gaps/
+---
+{%- comment %} The list comes from the posts: a meeting drops off once this sentence is removed from its post. {% endcomment -%}
+{%- assign missing = site.posts | where_exp: "post", "post.content contains 'No description of this meeting has been found'" | sort: "date" -%}
+{%- assign issues = "https://github.com/" | append: site.repository | append: "/issues/new" -%}
+<p>The Guild met for more than 20 years, and we’ve restored nearly every meeting. A few are still a mystery. If you were there, even a sentence or two would help.</p>
+
+<h2 id="meetings">What happened at these meetings?</h2>
+<p>We know the topic of these {{ missing.size }} meetings, but have no description of them.</p>
+<ul class="gaps">
+  {%- for post in missing %}
+  {%- assign topic = post.title | split: " Meeting: " | last %}
+  {%- assign day = post.meeting.date | date: "%B %-d, %Y" %}
+  {%- capture subject %}{{ day }}: {{ topic }}{% endcapture %}
+  <li>
+    <time datetime="{{ post.meeting.date }}">{{ day }}</time>
+    <div>
+      <a href="{{ post.url | relative_url }}">{{ topic | escape }}</a>
+      <span>{% if post.meeting.speakers %}{{ post.meeting.speakers | join: ", " | escape }}{% else %}Who spoke?{% endif %}</span>
+    </div>
+    <a class="gaps__add" href="{{ issues }}?title={{ subject | url_encode }}" aria-label="I remember the {{ day }} meeting">I remember this</a>
+  </li>
+  {%- endfor %}
+</ul>
+
+<h2 id="months">Did we meet in these months?</h2>
+<p>We have no meeting on record for these months. An old email, flyer, or calendar entry could settle it.</p>
+<ul class="gaps">
+  {%- for gap in site.data.gaps %}
+  <li>
+    <strong>{{ gap.when }}</strong>
+    <div>{{ gap.known }}</div>
+    <a class="gaps__add" href="{{ issues }}?title={{ gap.when | url_encode }}" aria-label="I remember {{ gap.when }}">I remember this</a>
+  </li>
+  {%- endfor %}
+</ul>
+
+<h2 id="tell-us">How to tell us</h2>
+<p><strong>I remember this</strong> opens a form on GitHub, where you’ll need a free account. What you write there is public, so please leave out phone numbers and email addresses. Not sure of a detail? Send it anyway and say so.</p>
+<p>Have slides, photos, or a recording, or spotted a mistake in another post? Our <a href="https://github.com/EnterpriseDevelopersGuild/EnterpriseDevelopersGuild.github.io/blob/main/CONTRIBUTING.md">contributing guide</a> explains how to share them.</p>
